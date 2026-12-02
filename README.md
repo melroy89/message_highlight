@@ -2,6 +2,8 @@
 
 Colour-code messages in Roundcube’s message list so important mail is easier to spot.
 
+![Roundcube inbox with fictional messages highlighted by sender and subject](screenshots/social-preview.png)
+
 ## Features
 
 Create and manage rules in **Settings → Message Highlights**.
