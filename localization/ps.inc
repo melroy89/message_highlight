@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'د دې قطار لاندې یو اضافي ق�
 $labels['deleteconfirm'] = 'ایا تاسو رښتیا غواړئ دا قاعده حذف کړئ؟';
 $labels['headererror'] = 'د پیغام په قاعده کې تېروتنه';
 $labels['invalidcolor'] = 'غلط رنګ';
-$labels['mh_contains_example'] = 'بل';
 $labels['mh_match_type'] = 'د سمون ډول';
 $labels['mh_contains'] = 'لري';
 $labels['mh_address'] = 'د برېښنالیک پته دا ده';

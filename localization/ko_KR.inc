@@ -9,7 +9,6 @@ $labels['mh_add_description'] = '이 행 아래에 추가 행을 추가합니다
 $labels['deleteconfirm'] = '이 규칙을 정말 삭제하시겠습니까?';
 $labels['headererror'] = '메시지 규칙에 오류 발생';
 $labels['invalidcolor'] = '잘못된 색상';
-$labels['mh_contains_example'] = '청구서';
 $labels['mh_match_type'] = '일치 유형';
 $labels['mh_contains'] = '포함';
 $labels['mh_address'] = '이메일 주소가 다음과 같음';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'ഈ വരിക്ക് താഴെ ഒര�
 $labels['deleteconfirm'] = 'നിങ്ങൾ ഈ നിയമം ശരിക്കും ഇല്ലാതാക്കാൻ ആഗ്രഹിക്കുന്നുണ്ടോ?';
 $labels['headererror'] = 'സന്ദേശ നിയമത്തിലെ പിശക്';
 $labels['invalidcolor'] = 'അസാധുവായ നിറം';
-$labels['mh_contains_example'] = 'ഇൻവോയ്സ്';
 $labels['mh_match_type'] = 'പൊരുത്തത്തിന്റെ തരം';
 $labels['mh_contains'] = 'അടങ്ങുന്നു';
 $labels['mh_address'] = 'ഇമെയിൽ വിലാസം ഇതാണ്';

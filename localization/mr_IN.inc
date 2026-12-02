@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'या ओळीखाली एक अति�
 $labels['deleteconfirm'] = 'तुम्हाला खरोखर हा नियम हटवायचा आहे का?';
 $labels['headererror'] = 'संदेश नियमात त्रुटी';
 $labels['invalidcolor'] = 'अमान्य रंग';
-$labels['mh_contains_example'] = 'चलन';
 $labels['mh_match_type'] = 'जुळणीचा प्रकार';
 $labels['mh_contains'] = 'समाविष्ट आहे';
 $labels['mh_address'] = 'ईमेल पत्ता हा आहे';

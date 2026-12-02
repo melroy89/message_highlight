@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'اس قطار کے نیچے ایک اضافی �
 $labels['deleteconfirm'] = 'کیا آپ واقعی اس قاعدے کو حذف کرنا چاہتے ہیں؟';
 $labels['headererror'] = 'پیغام کے قاعدے میں خرابی';
 $labels['invalidcolor'] = 'غلط رنگ';
-$labels['mh_contains_example'] = 'رسید';
 $labels['mh_match_type'] = 'مطابقت کی قسم';
 $labels['mh_contains'] = 'شامل ہے';
 $labels['mh_address'] = 'ای میل پتہ ہے';

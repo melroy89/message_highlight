@@ -33,7 +33,7 @@ function mh_update_match(header) {
   row.find('.mh_match_value').toggle(header.value !== 'unread');
   var input = row.find('.rcmfd_mh_input');
   var examples = { address: 'billing@example.com', domain: 'example.com' };
-  input.attr('placeholder', examples[operator.val()] || input.attr('data-contains-example'));
+  input.attr('placeholder', examples[operator.val()] || '');
 }
 
 /* insert row event to color a mail row */

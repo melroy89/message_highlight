@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Thêm một hàng bổ sung bên dưới hàng 
 $labels['deleteconfirm'] = 'Bạn thực sự muốn xóa quy tắc này sao?';
 $labels['headererror'] = 'Lỗi trong quy tắc tin nhắn';
 $labels['invalidcolor'] = 'Màu không hợp lệ';
-$labels['mh_contains_example'] = 'Hóa đơn';
 $labels['mh_match_type'] = 'Kiểu khớp';
 $labels['mh_contains'] = 'chứa';
 $labels['mh_address'] = 'địa chỉ email là';

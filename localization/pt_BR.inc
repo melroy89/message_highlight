@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Fatura';
 $labels['mh_match_type'] = 'Tipo de correspondência';
 $labels['mh_contains'] = 'contém';
 $labels['mh_address'] = 'endereço de e-mail é';

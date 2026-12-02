@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Cuir sraith bhreise leis faoin sraith seo.';
 $labels['deleteconfirm'] = 'Ar mhaith leat an riail seo a scriosadh i ndáiríre?';
 $labels['headererror'] = 'Earráid sa riail teachtaireachta';
 $labels['invalidcolor'] = 'Dath neamhbhailí';
-$labels['mh_contains_example'] = 'Sonrasc';
 $labels['mh_match_type'] = 'Cineál meaitseála';
 $labels['mh_contains'] = 'ina bhfuil';
 $labels['mh_address'] = 'is é an seoladh ríomhphoist';

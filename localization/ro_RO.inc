@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Adăugați un rând suplimentar sub acest rând
 $labels['deleteconfirm'] = 'Chiar doriți să ștergeți această regulă?';
 $labels['headererror'] = 'Eroare în regula mesajului';
 $labels['invalidcolor'] = 'Culoare invalidă';
-$labels['mh_contains_example'] = 'Factură';
 $labels['mh_match_type'] = 'Tip de potrivire';
 $labels['mh_contains'] = 'conține';
 $labels['mh_address'] = 'adresa de e-mail este';

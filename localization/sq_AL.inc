@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Shto një rresht shtesë nën këtë rresht';
 $labels['deleteconfirm'] = 'A dëshironi me të vërtetë të fshini këtë rregull?';
 $labels['headererror'] = 'Gabim në rregullën e mesazhit';
 $labels['invalidcolor'] = 'Ngjyrë e pavlefshme';
-$labels['mh_contains_example'] = 'Faturë';
 $labels['mh_match_type'] = 'Lloji i përputhjes';
 $labels['mh_contains'] = 'përmban';
 $labels['mh_address'] = 'adresa e emailit është';

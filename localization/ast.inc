@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Amestar una regla debaxo d\'esta';
 $labels['deleteconfirm'] = '¿Quies desaniciar esta regla?';
 $labels['headererror'] = 'Error na regla de mensaxes';
 $labels['invalidcolor'] = 'Color non válidu';
-$labels['mh_contains_example'] = 'Factura';
 $labels['mh_match_type'] = 'Tipu de coincidencia';
 $labels['mh_contains'] = 'contién';
 $labels['mh_address'] = 'la direición de corréu ye';

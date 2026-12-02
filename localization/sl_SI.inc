@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Dodajte dodatno vrstico pod to vrstico';
 $labels['deleteconfirm'] = 'Ali res želite izbrisati to pravilo?';
 $labels['headererror'] = 'Napaka v pravilu sporočila';
 $labels['invalidcolor'] = 'Neveljavna barva';
-$labels['mh_contains_example'] = 'Račun';
 $labels['mh_match_type'] = 'Vrsta ujemanja';
 $labels['mh_contains'] = 'vsebuje';
 $labels['mh_address'] = 'e-poštni naslov je';

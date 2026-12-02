@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'ამ რიგის ქვეშ დაა�
 $labels['deleteconfirm'] = 'ნამდვილად გსურთ ამ წესის წაშლა?';
 $labels['headererror'] = 'შეცდომა შეტყობინების წესში';
 $labels['invalidcolor'] = 'არასწორი ფერი';
-$labels['mh_contains_example'] = 'ინვოისი';
 $labels['mh_match_type'] = 'დამთხვევის ტიპი';
 $labels['mh_contains'] = 'შეიცავს';
 $labels['mh_address'] = 'ელფოსტის მისამართია';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Rnu alugen ddaw n wa';
 $labels['deleteconfirm'] = 'Tebɣiḍ ad tekkseḍ alugen-a?';
 $labels['headererror'] = 'Tuccḍa deg ulugen n yiznan';
 $labels['invalidcolor'] = 'Ini arameɣtu';
-$labels['mh_contains_example'] = 'Tafaturt';
 $labels['mh_match_type'] = 'Anaw n umṣada';
 $labels['mh_contains'] = 'yegber';
 $labels['mh_address'] = 'tansa imayl d';

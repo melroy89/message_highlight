@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'เพิ่มแถวเพิ่มเต�
 $labels['deleteconfirm'] = 'คุณต้องการจะลบกฎนี้จริง ๆ หรือไม่';
 $labels['headererror'] = 'ข้อผิดพลาดในกฎการตรวจสอบข้อความ';
 $labels['invalidcolor'] = 'สีไม่ถูกต้อง';
-$labels['mh_contains_example'] = 'ใบแจ้งหนี้';
 $labels['mh_match_type'] = 'ประเภทการจับคู่';
 $labels['mh_contains'] = 'มี';
 $labels['mh_address'] = 'ที่อยู่อีเมลคือ';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'இந்த வரிக்குக் கீ
 $labels['deleteconfirm'] = 'இந்த விதியை நீக்க நீங்கள் உண்மையிலேயே விரும்புகிறீர்களா?';
 $labels['headererror'] = 'செய்தி விதியிலுள்ள பிழை';
 $labels['invalidcolor'] = 'செயலற்ற நிறம்';
-$labels['mh_contains_example'] = 'விலைப்பட்டியல்';
 $labels['mh_match_type'] = 'பொருத்த வகை';
 $labels['mh_contains'] = 'கொண்டுள்ளது';
 $labels['mh_address'] = 'மின்னஞ்சல் முகவரி இது';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'یک ردیف اضافی زیر این ردیف
 $labels['deleteconfirm'] = 'آیا واقعاً می‌خواهید این قانون را حذف کنید؟';
 $labels['headererror'] = 'خطا در قاعده پیام';
 $labels['invalidcolor'] = 'رنگ نامعتبر';
-$labels['mh_contains_example'] = 'صورت‌حساب';
 $labels['mh_match_type'] = 'نوع مطابقت';
 $labels['mh_contains'] = 'شامل است';
 $labels['mh_address'] = 'نشانی ایمیل برابر است با';

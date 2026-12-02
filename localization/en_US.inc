@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Invoice';
 $labels['mh_match_type'] = 'Match type';
 $labels['mh_contains'] = 'contains';
 $labels['mh_address'] = 'email address is';

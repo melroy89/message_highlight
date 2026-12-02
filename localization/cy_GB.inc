@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Ychwanegwch res ychwanegol o dan y rhes hon.';
 $labels['deleteconfirm'] = 'Ydych chi wir eisiau dileu\'r rheol hon?';
 $labels['headererror'] = 'Gwall yn y rheol neges';
 $labels['invalidcolor'] = 'Lliw annilys';
-$labels['mh_contains_example'] = 'Anfoneb';
 $labels['mh_match_type'] = 'Math o gyfatebiad';
 $labels['mh_contains'] = 'yn cynnwys';
 $labels['mh_address'] = 'y cyfeiriad e-bost yw';

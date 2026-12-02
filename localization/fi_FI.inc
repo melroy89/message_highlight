@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Lisää sääntö tämän alapuolelle';
 $labels['deleteconfirm'] = 'Haluatko varmasti poistaa tämän säännön?';
 $labels['headererror'] = 'Virhe viestisäännössä';
 $labels['invalidcolor'] = 'Virheellinen väri';
-$labels['mh_contains_example'] = 'Lasku';
 $labels['mh_match_type'] = 'Vastaavuuden tyyppi';
 $labels['mh_contains'] = 'sisältää';
 $labels['mh_address'] = 'sähköpostiosoite on';

@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'Vole tu vermente deler iste regula?';
 $labels['headererror'] = 'Error in le regula de messages';
 $labels['invalidcolor'] = 'Color invalide';
 
-$labels['mh_contains_example'] = 'Factura';
 $labels['mh_match_type'] = 'Typo de correspondentia';
 $labels['mh_contains'] = 'contine';
 $labels['mh_address'] = 'le adresse de e-posta es';

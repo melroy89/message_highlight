@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'តើអ្នកពិតជាចង់លុប�
 $labels['headererror'] = 'កំហុសក្នុងច្បាប់សារ';
 $labels['invalidcolor'] = 'ពណ៌មិនត្រឹមត្រូវ';
 
-$labels['mh_contains_example'] = 'វិក្កយបត្រ';
 $labels['mh_match_type'] = 'ប្រភេទនៃការផ្គូផ្គង';
 $labels['mh_contains'] = 'មាន';
 $labels['mh_address'] = 'អាសយដ្ឋានអ៊ីមែលគឺ';

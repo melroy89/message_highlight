@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Tilføj en regel under denne';
 $labels['deleteconfirm'] = 'Vil du virkelig slette denne regel?';
 $labels['headererror'] = 'Fejl i beskedregel';
 $labels['invalidcolor'] = 'Ugyldig farve';
-$labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Matchtype';
 $labels['mh_contains'] = 'indeholder';
 $labels['mh_address'] = 'e-mailadressen er';

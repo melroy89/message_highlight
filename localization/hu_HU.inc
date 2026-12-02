@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Számla';
 $labels['mh_match_type'] = 'Egyezés típusa';
 $labels['mh_contains'] = 'tartalmazza';
 $labels['mh_address'] = 'az e-mail-cím megegyezik';

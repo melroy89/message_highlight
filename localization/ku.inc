@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'Tu bi rastî dixwazî vê rêzikê jê bibî?';
 $labels['headererror'] = 'Di rêzika peyamê de çewtî heye';
 $labels['invalidcolor'] = 'Rengê nederbasdar';
 
-$labels['mh_contains_example'] = 'Fatûre';
 $labels['mh_match_type'] = 'Cureyê lihevhatinê';
 $labels['mh_contains'] = 'dihewîne';
 $labels['mh_address'] = 'navnîşana e-nameyê ev e';

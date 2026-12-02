@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Ushbu qator ostiga qo\'shimcha qator qo\'shing'
 $labels['deleteconfirm'] = 'Siz haqiqatan ham bu qoidani o\'chirmoqchimisiz?';
 $labels['headererror'] = 'Xabar qoidasida xato';
 $labels['invalidcolor'] = 'Noto\'g\'ri rang';
-$labels['mh_contains_example'] = 'Hisob-faktura';
 $labels['mh_match_type'] = 'Moslik turi';
 $labels['mh_contains'] = 'o‘z ichiga oladi';
 $labels['mh_address'] = 'elektron pochta manzili';

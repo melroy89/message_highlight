@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'فاتورة';
 $labels['mh_match_type'] = 'نوع المطابقة';
 $labels['mh_contains'] = 'يحتوي على';
 $labels['mh_address'] = 'عنوان البريد الإلكتروني يساوي';

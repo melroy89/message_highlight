@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = '发票';
 $labels['mh_match_type'] = '匹配方式';
 $labels['mh_contains'] = '包含';
 $labels['mh_address'] = '电子邮件地址为';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Добавяне на допълнителен 
 $labels['deleteconfirm'] = 'Наистина ли искате да изтриете това правило?';
 $labels['headererror'] = 'Грешка в правилото за съобщения';
 $labels['invalidcolor'] = 'Невалиден цвят';
-$labels['mh_contains_example'] = 'Фактура';
 $labels['mh_match_type'] = 'Тип съвпадение';
 $labels['mh_contains'] = 'съдържа';
 $labels['mh_address'] = 'имейл адресът е';

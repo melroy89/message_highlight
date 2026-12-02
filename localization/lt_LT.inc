@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Po šia eilute pridėkite papildomą eilutę';
 $labels['deleteconfirm'] = 'Ar tikrai norite ištrinti šią taisyklę?';
 $labels['headererror'] = 'Klaida pranešimo taisyklėje';
 $labels['invalidcolor'] = 'Netinkama spalva';
-$labels['mh_contains_example'] = 'Sąskaita';
 $labels['mh_match_type'] = 'Atitikties tipas';
 $labels['mh_contains'] = 'turi';
 $labels['mh_address'] = 'el. pašto adresas yra';

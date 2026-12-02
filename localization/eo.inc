@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Aldoni regulon sub ĉi tiu';
 $labels['deleteconfirm'] = 'Ĉu vi vere volas forigi ĉi tiun regulon?';
 $labels['headererror'] = 'Eraro en mesaĝa regulo';
 $labels['invalidcolor'] = 'Nevalida koloro';
-$labels['mh_contains_example'] = 'Fakturo';
 $labels['mh_match_type'] = 'Tipo de kongruo';
 $labels['mh_contains'] = 'enhavas';
 $labels['mh_address'] = 'retpoŝta adreso estas';

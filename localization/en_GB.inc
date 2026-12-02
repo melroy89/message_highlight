@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Add a rule below this one';
 $labels['deleteconfirm'] = 'Do you really want to delete this rule?';
 $labels['headererror'] = 'Error in message rule';
 $labels['invalidcolor'] = 'Invalid colour';
-$labels['mh_contains_example'] = 'Invoice';
 $labels['mh_match_type'] = 'Match type';
 $labels['mh_contains'] = 'contains';
 $labels['mh_address'] = 'email address is';

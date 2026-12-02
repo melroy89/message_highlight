@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Tambah satu baris tambahan di bawah baris ini';
 $labels['deleteconfirm'] = 'Adakah anda benar-benar mahu memadam peraturan ini?';
 $labels['headererror'] = 'Ralat dalam peraturan mesej';
 $labels['invalidcolor'] = 'Warna tidak sah';
-$labels['mh_contains_example'] = 'Invois';
 $labels['mh_match_type'] = 'Jenis padanan';
 $labels['mh_contains'] = 'mengandungi';
 $labels['mh_address'] = 'alamat e-mel ialah';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = '在此規則下方新增規則';
 $labels['deleteconfirm'] = '確定要刪除此規則嗎？';
 $labels['headererror'] = '郵件規則錯誤';
 $labels['invalidcolor'] = '無效的顏色';
-$labels['mh_contains_example'] = '發票';
 $labels['mh_match_type'] = '比對類型';
 $labels['mh_contains'] = '包含';
 $labels['mh_address'] = '電子郵件地址為';

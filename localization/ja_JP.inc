@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = '請求書';
 $labels['mh_match_type'] = '一致条件';
 $labels['mh_contains'] = 'を含む';
 $labels['mh_address'] = 'メールアドレスが一致';

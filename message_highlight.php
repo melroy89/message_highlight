@@ -192,7 +192,6 @@ class message_highlight extends rcube_plugin
       'type' => 'text',
       'autocomplete' => 'off',
       'value' => $input,
-      'data-contains-example' => $this->gettext('mh_contains_example'),
     ]);
 
     // color box

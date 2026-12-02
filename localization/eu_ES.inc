@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Gehi ezazu lerro bat gehiago lerro honen azpian
 $labels['deleteconfirm'] = 'Benetan arau hau ezabatu nahi duzu?';
 $labels['headererror'] = 'Mezu-arauaren akatsa';
 $labels['invalidcolor'] = 'Kolore baliogabea';
-$labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Bat-etortze mota';
 $labels['mh_contains'] = 'hau dauka';
 $labels['mh_address'] = 'helbide elektronikoa hau da';

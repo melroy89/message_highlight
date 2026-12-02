@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Füügt eng zousätzlech Rei ënner dëser Rei 
 $labels['deleteconfirm'] = 'Wëllt Dir dës Regel wierklech läschen?';
 $labels['headererror'] = 'Feeler an der Noriicht-Regel';
 $labels['invalidcolor'] = 'Onvalidé Faarf';
-$labels['mh_contains_example'] = 'Rechnung';
 $labels['mh_match_type'] = 'Typ vun Iwwereneestëmmung';
 $labels['mh_contains'] = 'enthält';
 $labels['mh_address'] = 'd\'E-Mail-Adress ass';

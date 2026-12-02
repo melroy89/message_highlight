@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Factuur';
 $labels['mh_match_type'] = 'Type overeenkomst';
 $labels['mh_contains'] = 'bevat';
 $labels['mh_address'] = 'e-mailadres is';

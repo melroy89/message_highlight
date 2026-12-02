@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'चालान';
 $labels['mh_match_type'] = 'मिलान का प्रकार';
 $labels['mh_contains'] = 'में शामिल है';
 $labels['mh_address'] = 'ईमेल पता है';

@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'ነዚ ሕጊ ብርግጽ ክትደምስሶ ትደ
 $labels['headererror'] = 'ኣብ ሕጊ መልእኽቲ ጌጋ ኣሎ';
 $labels['invalidcolor'] = 'ዘይቅኑዕ ሕብሪ';
 
-$labels['mh_contains_example'] = 'መኽፈሊ ሰነድ';
 $labels['mh_match_type'] = 'ዓይነት ምስምማዕ';
 $labels['mh_contains'] = 'ዝሓዘ';
 $labels['mh_address'] = 'ኣድራሻ ኢመይል እዚ እዩ';

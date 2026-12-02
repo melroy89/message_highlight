@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Додайте додатковий рядок 
 $labels['deleteconfirm'] = 'Ви дійсно хочете видалити це правило?';
 $labels['headererror'] = 'Помилка в правилі повідомлення';
 $labels['invalidcolor'] = 'Неправильний колір';
-$labels['mh_contains_example'] = 'Рахунок';
 $labels['mh_match_type'] = 'Тип збігу';
 $labels['mh_contains'] = 'містить';
 $labels['mh_address'] = 'адреса електронної пошти дорівнює';

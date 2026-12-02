@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'بۇ قائىدىنى راستىنلا ئۆچۈرە�
 $labels['headererror'] = 'ئېلخەت قائىدىسىدە خاتالىق بار';
 $labels['invalidcolor'] = 'ئىناۋەتسىز رەڭ';
 
-$labels['mh_contains_example'] = 'تالون';
 $labels['mh_match_type'] = 'ماسلىشىش تۈرى';
 $labels['mh_contains'] = 'ئۆز ئىچىگە ئالىدۇ';
 $labels['mh_address'] = 'ئېلخەت ئادرېسى';

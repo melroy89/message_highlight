@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Ավելացրեք այս տողի տակ մե�
 $labels['deleteconfirm'] = 'Դուք իսկապես ուզում եք ջնջել այս կանոնը՞';
 $labels['headererror'] = 'Սխալ հաղորդագրության կանոնում';
 $labels['invalidcolor'] = 'Անվավեր գույն';
-$labels['mh_contains_example'] = 'Հաշիվ';
 $labels['mh_match_type'] = 'Համընկնման տեսակ';
 $labels['mh_contains'] = 'պարունակում է';
 $labels['mh_address'] = 'էլփոստի հասցեն է';

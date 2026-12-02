@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'Wolle jo dizze regel wis fuortsmite?';
 $labels['headererror'] = 'Flater yn berjochtregel';
 $labels['invalidcolor'] = 'Unjildige kleur';
 
-$labels['mh_contains_example'] = 'Faktuer';
 $labels['mh_match_type'] = 'Soart oerienkomst';
 $labels['mh_contains'] = 'befettet';
 $labels['mh_address'] = 'e-mailadres is';

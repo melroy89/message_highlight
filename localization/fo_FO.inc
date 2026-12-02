@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'Vilt tú veruliga strika hesa regluna?';
 $labels['headererror'] = 'Villa í boðreglu';
 $labels['invalidcolor'] = 'Ógildugur litur';
 
-$labels['mh_contains_example'] = 'Rokning';
 $labels['mh_match_type'] = 'Samsvarsslag';
 $labels['mh_contains'] = 'inniheldur';
 $labels['mh_address'] = 'teldupostadressan er';

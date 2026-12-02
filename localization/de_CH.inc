@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Eine Regel unter dieser Regel hinzufügen';
 $labels['deleteconfirm'] = 'Möchten Sie diese Regel wirklich löschen?';
 $labels['headererror'] = 'Diese Regel ist fehlerhaft';
 $labels['invalidcolor'] = 'Ungültige Farbauswahl';
-$labels['mh_contains_example'] = 'Rechnung';
 $labels['mh_match_type'] = 'Vergleichsart';
 $labels['mh_contains'] = 'enthält';
 $labels['mh_address'] = 'E-Mail-Adresse ist';

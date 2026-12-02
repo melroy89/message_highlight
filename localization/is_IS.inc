@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Bættu við einni auka röð undir þessari rö
 $labels['deleteconfirm'] = 'Viltu virkilega eyða þessari reglu?';
 $labels['headererror'] = 'Villa í skilaboðareglunni';
 $labels['invalidcolor'] = 'Ógildur litur';
-$labels['mh_contains_example'] = 'Reikningur';
 $labels['mh_match_type'] = 'Tegund samsvörunar';
 $labels['mh_contains'] = 'inniheldur';
 $labels['mh_address'] = 'netfang er';

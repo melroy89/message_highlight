@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'ಈ ನಿಯಮವನ್ನು ಅಳಿಸಲು �
 $labels['headererror'] = 'ಸಂದೇಶ ನಿಯಮದಲ್ಲಿ ದೋಷ';
 $labels['invalidcolor'] = 'ಅಮಾನ್ಯ ಬಣ್ಣ';
 
-$labels['mh_contains_example'] = 'ಸರಕುಪಟ್ಟಿ';
 $labels['mh_match_type'] = 'ಹೊಂದಾಣಿಕೆಯ ವಿಧ';
 $labels['mh_contains'] = 'ಹೊಂದಿದೆ';
 $labels['mh_address'] = 'ಇಮೇಲ್ ವಿಳಾಸವು';

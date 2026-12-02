@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Счёт';
 $labels['mh_match_type'] = 'Тип совпадения';
 $labels['mh_contains'] = 'содержит';
 $labels['mh_address'] = 'адрес электронной почты совпадает с';

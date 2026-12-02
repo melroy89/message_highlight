@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Bu satırın altına fazladan bir satır ekleyi
 $labels['deleteconfirm'] = 'Bu kuralı gerçekten silmek istiyor musunuz?';
 $labels['headererror'] = 'Mesaj kuralında hata';
 $labels['invalidcolor'] = 'Geçersiz renk';
-$labels['mh_contains_example'] = 'Fatura';
 $labels['mh_match_type'] = 'Eşleşme türü';
 $labels['mh_contains'] = 'içerir';
 $labels['mh_address'] = 'e-posta adresi şudur';

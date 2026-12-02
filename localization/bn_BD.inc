@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'চালান';
 $labels['mh_match_type'] = 'মিলের ধরন';
 $labels['mh_contains'] = 'এর মধ্যে আছে';
 $labels['mh_address'] = 'ইমেইল ঠিকানা হলো';

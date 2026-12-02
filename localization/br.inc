@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Ouzhpennañ ur renkennad ouzhpenn dindan ar ren
 $labels['deleteconfirm'] = 'Ha fellout a ra deoc\'h da vat diverkañ ar reolenn-mañ?';
 $labels['headererror'] = 'Fazi er reolenn gemennadenn';
 $labels['invalidcolor'] = 'Liv direizh';
-$labels['mh_contains_example'] = 'Fakturenn';
 $labels['mh_match_type'] = 'Seurt kenglotadur';
 $labels['mh_contains'] = 'a endalc\'h';
 $labels['mh_address'] = 'ar chomlec\'h postel zo';

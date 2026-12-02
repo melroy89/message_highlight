@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'Desirás-tu realmint zeletar acest regleu?';
 $labels['headererror'] = 'Ärör in el regleu dels mensatxen';
 $labels['invalidcolor'] = 'Colour non valáivel';
 
-$labels['mh_contains_example'] = 'Invice';
 $labels['mh_match_type'] = 'Sortă da corespunsençù';
 $labels['mh_contains'] = 'cuntir';
 $labels['mh_address'] = 'adreçéu del telepost es';

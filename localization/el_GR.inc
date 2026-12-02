@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Προσθήκη κανόνα κάτω από �
 $labels['deleteconfirm'] = 'Θέλετε πραγματικά να διαγράψετε αυτόν τον κανόνα;';
 $labels['headererror'] = 'Σφάλμα στον κανόνα μηνυμάτων';
 $labels['invalidcolor'] = 'Μη έγκυρο χρώμα';
-$labels['mh_contains_example'] = 'Τιμολόγιο';
 $labels['mh_match_type'] = 'Τύπος αντιστοίχισης';
 $labels['mh_contains'] = 'περιέχει';
 $labels['mh_address'] = 'η διεύθυνση email είναι';

@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Typ shody';
 $labels['mh_contains'] = 'obsahuje';
 $labels['mh_address'] = 'e-mailová adresa je';

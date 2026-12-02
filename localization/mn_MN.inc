@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Энэ мөрний доор нэмэлт мө�
 $labels['deleteconfirm'] = 'Та үнэхээр энэ дүрмийг устгахыг хүсч байна уу?';
 $labels['headererror'] = 'Мессежийн дүрэмд алдаа';
 $labels['invalidcolor'] = 'Хүчин төгөлдөр бус өнгө';
-$labels['mh_contains_example'] = 'Нэхэмжлэх';
 $labels['mh_match_type'] = 'Тохирох төрөл';
 $labels['mh_contains'] = 'агуулсан';
 $labels['mh_address'] = 'имэйл хаяг нь';

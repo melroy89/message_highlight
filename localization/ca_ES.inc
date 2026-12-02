@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Afegeix una fila extra sota aquesta fila.';
 $labels['deleteconfirm'] = 'Realment vols eliminar aquesta regla?';
 $labels['headererror'] = 'Error a la regla de missatges';
 $labels['invalidcolor'] = 'Color invàlid';
-$labels['mh_contains_example'] = 'Factura';
 $labels['mh_match_type'] = 'Tipus de coincidència';
 $labels['mh_contains'] = 'conté';
 $labels['mh_address'] = 'l\'adreça de correu és';

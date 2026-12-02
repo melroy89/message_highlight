@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Typ dopasowania';
 $labels['mh_contains'] = 'zawiera';
 $labels['mh_address'] = 'adres e-mail to';

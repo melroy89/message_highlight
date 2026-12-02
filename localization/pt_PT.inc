@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Adicionar uma linha extra por baixo desta linha
 $labels['deleteconfirm'] = 'Pretende mesmo eliminar esta regra?';
 $labels['headererror'] = 'Erro na regra de mensagem';
 $labels['invalidcolor'] = 'Cor inválida';
-$labels['mh_contains_example'] = 'Fatura';
 $labels['mh_match_type'] = 'Tipo de correspondência';
 $labels['mh_contains'] = 'contém';
 $labels['mh_address'] = 'o endereço de correio é';

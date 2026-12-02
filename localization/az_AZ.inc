@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Bu sətrin altına əlavə bir sətr əlavə ed
 $labels['deleteconfirm'] = 'Həqiqətən bu qaydanı silmək istəyirsinizmi?';
 $labels['headererror'] = 'Mesaj qaydasında səhv';
 $labels['invalidcolor'] = 'Etibarsız rəng';
-$labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Uyğunluq növü';
 $labels['mh_contains'] = 'ehtiva edir';
 $labels['mh_address'] = 'e-poçt ünvanı budur';

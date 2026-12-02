@@ -1,5 +1,4 @@
 <?php
-$labels['mh_contains_example'] = 'Faktur';
 $labels['mh_match_type'] = 'Jenis pencocokan';
 $labels['mh_contains'] = 'mengandung';
 $labels['mh_address'] = 'alamat email adalah';

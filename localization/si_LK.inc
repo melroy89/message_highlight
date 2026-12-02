@@ -11,7 +11,6 @@ $labels['deleteconfirm'] = 'ඔබට මෙම නීතිය මැකීම�
 $labels['headererror'] = 'පණිවිඩ නීතියේ දෝෂයකි';
 $labels['invalidcolor'] = 'වලංගු නොවන වර්ණයකි';
 
-$labels['mh_contains_example'] = 'ඉන්වොයිසිය';
 $labels['mh_match_type'] = 'ගැළපීමේ වර්ගය';
 $labels['mh_contains'] = 'අඩංගු වේ';
 $labels['mh_address'] = 'විද්‍යුත් තැපැල් ලිපිනය වන්නේ';

@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Voeg een regel toe onder deze regel';
 $labels['deleteconfirm'] = 'Wilt u deze regel echt verwijderen?';
 $labels['headererror'] = 'Fout in configuratie';
 $labels['invalidcolor'] = 'Onjuiste kleur';
-$labels['mh_contains_example'] = 'Factuur';
 $labels['mh_match_type'] = 'Type overeenkomst';
 $labels['mh_contains'] = 'bevat';
 $labels['mh_address'] = 'e-mailadres is';

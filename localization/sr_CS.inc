@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Додајте додатни ред испод
 $labels['deleteconfirm'] = 'Да ли заиста желите да избришете ово правило?';
 $labels['headererror'] = 'Грешка у правилу за поруке';
 $labels['invalidcolor'] = 'Неважећа боја';
-$labels['mh_contains_example'] = 'Фактура';
 $labels['mh_match_type'] = 'Врста подударања';
 $labels['mh_contains'] = 'садржи';
 $labels['mh_address'] = 'адреса е-поште је';

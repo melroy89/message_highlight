@@ -9,7 +9,6 @@ $labels['mh_add_description'] = 'Lisage selle rea alla täiendav rida';
 $labels['deleteconfirm'] = 'Kas te tõesti soovite selle reegli kustutada?';
 $labels['headererror'] = 'Viga sõnumi reeglis';
 $labels['invalidcolor'] = 'Vale värv';
-$labels['mh_contains_example'] = 'Arve';
 $labels['mh_match_type'] = 'Vaste tüüp';
 $labels['mh_contains'] = 'sisaldab';
 $labels['mh_address'] = 'e-posti aadress on';
