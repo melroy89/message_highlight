@@ -1,24 +1,45 @@
 <?php
 
+// Copy this file to config.inc.php to configure administrator-wide fallback rules.
+// User rules take priority. These rules do not appear in the user's rule editor.
+// Leave the list empty for no administrator-defined highlights.
 $rcmail_config['message_highlight_default'] = array(
-  array(
-      'header' => 'subject',
-      'input'  => 'My Subject',
-      'color' => '#ff0000'
-  ),
-  array(
-      'header' => 'from',
-      'input'  => 'nobody@example.com',
-      'color' => '#00ff00'
-  ),
-  array(
-      'header' => 'to',
-      'input'  => 'nobody@example.com',
-      'color' => '#0000ff'
-  ),
-  array(
-      'header' => 'cc',
-      'input'  => 'nobody@example.com',
-      'color' => '#0000ff'
-  ),
+  // Uncomment and customise examples as needed. Order controls priority.
+  // Put unread highlighting before other rules to use it while a message is unread.
+  // Marking it read reveals the next matching colour, or the normal row style.
+  // array(
+  //     'header'   => 'unread',
+  //     'operator' => 'contains',
+  //     'input'    => '',
+  //     'color'    => '#f8d7da'
+  // ),
+  // Text and address rules use the first match, from top to bottom.
+  // array(
+  //     'header'   => 'subject',
+  //     'operator' => 'contains',
+  //     'input'    => 'Invoice',
+  //     'color'    => '#fce5b5'
+  // ),
+  // array(
+  //     'header'   => 'from',
+  //     'operator' => 'address',
+  //     'input'    => 'billing@example.com',
+  //     'color'    => '#ccebdd'
+  // ),
+  // array(
+  //     'header'   => 'to',
+  //     'operator' => 'address',
+  //     'input'    => 'accounts@example.com',
+  //     'color'    => '#cce8f8'
+  // ),
+  // array(
+  //     'header'   => 'cc',
+  //     'operator' => 'domain',
+  //     'input'    => 'example.org',
+  //     'color'    => '#dfd5f3'
+  // ),
 );
+
+// Elastic display default: false = full-row background, true = coloured left edge.
+// Users can change this in Settings → Message Highlights.
+// $rcmail_config['message_highlight_edge'] = true;
