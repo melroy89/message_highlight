@@ -3,6 +3,9 @@ CHANGELOG message_highlight
 
 RELEASE 4.1.0
 
+- Highlight unread messages and update their colour immediately when their read status changes.
+- Add an optional coloured left edge in Elastic, automatic text contrast and visible row selection.
+- Fix shorthand colour contrast in older skins.
 - Match exact email addresses or domains in From, To and Cc rules.
 - Show localized match examples and simplify the Subject rule editor.
 - Add Arabic, Bengali, Hindi, Indonesian, Japanese, Simplified Chinese and Spanish translations.
