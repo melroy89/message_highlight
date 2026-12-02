@@ -1,6 +1,6 @@
-## message_highlight
+# Message Highlights
 
-With this plugin you can colorize the message index rows based on specific criteria like sender, recipient and subject. This repository is a fork and continuation of the orginal work by [Cor Bosman](https://github.com/corbosman/message_highlight).
+Colour-code messages in Roundcube’s message list so important mail is easier to spot.
 
 ## Features
 
@@ -14,34 +14,29 @@ Create and manage rules in **Settings → Message Highlights**.
 
 ## Install
 
-Use composer from the Roundcube root directory:
+Run Composer from the Roundcube installation directory.
 
 ```sh
 composer require melroy89/message_highlight:dev-master
 ```
 
-_NOTE:_ Answer **N** when composer ask you about plugin activation.
-
-Activate the plugin by editing the `HOME_RC/config/config.inc.php` file:
+If Composer asks whether to activate the plugin, answer **N**. Then add `message_highlight` to the existing plugin list in `config/config.inc.php`.
 
 ```php
 $config['plugins'] = [
-        // Other plugins...
-        'message_highlight',
+    // Existing plugins…
+    'message_highlight',
 ];
 ```
 
-And see the available config options in [config.inc.php-dist](./config.inc.php-dist) file. However, you should also be able to set these configs via the Roundcube -> `Settings` -> `Message Highlights`.
+Administrators can define default rules in the plugin’s configuration file. See [config.inc.php-dist](./config.inc.php-dist) for examples.
 
-## Contact
+## Support and credits
 
-- Author: Melroy van den Berg (melroy@melroy.org)
-- 2nd Author: Gene Hawkins (texxasrulez@yahoo.com)  
-- Original Author: Cor Bosman (cor@roundcu.be)
+Report bugs or request features through [GitHub Issues](https://github.com/melroy89/message_highlight/issues).
 
-Bug reports through [GitHub Issues](https://github.com/melroy89/message_highlight/issues).
+Melroy van den Berg and Gene Hawkins continued the [original plugin by Cor Bosman](https://github.com/corbosman/message_highlight).
 
 ## License
 
-This plugin is distributed under the GNU General Public License Version 2.
-Please read through the file LICENSE for more information about this license. See [LICENSE](./LICENSE).
+Licensed under the [GNU General Public License, version 2](./LICENSE).
