@@ -12,6 +12,8 @@ Create and manage rules in **Settings → Message Highlights**.
 - **Reorder rules** to control which colour wins when several rules match.
 - Switch between a **subtle coloured left edge** and a **full-row background highlight** in Elastic. Full-row highlights automatically adjust the text colour for contrast.
 
+![Message Highlights rule editor in Roundcube Elastic, showing unread, sender, subject, recipient and Cc rules](screenshots/rule-editor.png)
+
 ## Install
 
 Run Composer from the Roundcube installation directory.
