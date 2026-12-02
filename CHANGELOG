@@ -3,6 +3,8 @@ CHANGELOG message_highlight
 
 RELEASE 4.1.0
 
+- Fix saving preferences after deleting the last rule or leaving all match fields blank.
+- Fix rules for `0` missing a match at the end of a header.
 - Fix the colour picker image path for Roundcube 1.7.
 - Require `roundcube/plugin-installer` 0.3.5 or later in the 0.3 series.
 

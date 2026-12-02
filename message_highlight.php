@@ -85,7 +85,7 @@ class message_highlight extends rcube_plugin
    */
   function mh_find_match($message) {
     foreach($this->prefs as $p) {
-      if(stristr(rcube_mime::decode_header($message->{$p['header']}), $p['input'])) {
+      if(stristr(rcube_mime::decode_header($message->{$p['header']}), $p['input']) !== false) {
         return($p['color']);
       }
     }
@@ -179,11 +179,12 @@ class message_highlight extends rcube_plugin
 
     $rcmail = rcmail::get_instance();
 
-    $header  = rcube_utils::get_input_value('_mh_header', rcube_utils::INPUT_POST);
+    $header  = rcube_utils::get_input_value('_mh_header', rcube_utils::INPUT_POST) ?? [];
     $input   = rcube_utils::get_input_value('_mh_input', rcube_utils::INPUT_POST);
     $color   = rcube_utils::get_input_value('_mh_color', rcube_utils::INPUT_POST);
 
 
+    $prefs = [];
     for($i=0; $i < count($header); $i++) {
       if(!in_array($header[$i], array('subject', 'from', 'to', 'cc'))) {
         $rcmail->output->show_message('message_highlight.headererror', 'error');
