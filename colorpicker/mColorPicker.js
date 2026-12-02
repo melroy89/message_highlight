@@ -78,7 +78,7 @@
   };
 
   $.fn.mColorPicker.defaults = {
-    imageFolder: 'images/',
+    imageFolder: new URL('images/', document.currentScript.src).href,
     swatches: [
       "#ffffff",
       "#ffff00",
@@ -124,7 +124,7 @@
         width = 75,
         height = 25,
         flt = $t.css('float'),
-        image = (color == 'transparent')? "url('" + $o.imageFolder + "/grid.gif')": '',
+        image = (color == 'transparent')? "url('" + $o.imageFolder + "grid.gif')": '',
         colorPicker = '';
 
     $('body').append('<span id="color_work_area"></span>');
@@ -546,7 +546,6 @@
   $(document).ready(function () {
 
     $('.mh_color_input').mColorPicker({
-        imageFolder: 'plugins/message_highlight/colorpicker/images/',
         allowTransparency: false,
         showLogo: false,
         liveEvents: false,

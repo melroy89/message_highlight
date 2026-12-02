@@ -14,7 +14,7 @@
     }
   ],
   "require": {
-    "roundcube/plugin-installer": ">=0.1.3"
+    "roundcube/plugin-installer": "^0.3.5"
   },
   "support": {
     "email": "melroy@melroy.org",
