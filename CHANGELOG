@@ -1,6 +1,10 @@
 CHANGELOG message_highlight
 ===========================
 
+RELEASE 4.1.1
+
+- Expand and correct translations, disable sample rules by default, add plugin metadata and remove misleading text placeholders.
+
 RELEASE 4.1.0
 
 - Highlight unread messages and update their colour immediately when their read status changes.

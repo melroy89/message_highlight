@@ -7,7 +7,7 @@
 
 class message_highlight extends rcube_plugin
 {
-  const PLUGIN_VERSION = '4.1.0';
+  const PLUGIN_VERSION = '4.1.1';
 
   public static function info()
   {
