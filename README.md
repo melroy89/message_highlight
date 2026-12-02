@@ -35,7 +35,7 @@ Administrators can define default rules in the plugin’s configuration file. Se
 
 Report bugs or request features through [GitHub Issues](https://github.com/melroy89/message_highlight/issues).
 
-Melroy van den Berg and Gene Hawkins continued the [original plugin by Cor Bosman](https://github.com/corbosman/message_highlight).
+Melroy van den Berg maintains this plugin, building on earlier work by Gene Hawkins and [original author Cor Bosman](https://github.com/corbosman/message_highlight).
 
 ## License
 
