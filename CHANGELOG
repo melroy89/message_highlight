@@ -1,6 +1,11 @@
 CHANGELOG message_highlight
 ===========================
 
+RELEASE 4.1.0
+
+- Fix the colour picker image path for Roundcube 1.7.
+- Require `roundcube/plugin-installer` 0.3.5 or later in the 0.3 series.
+
 RELEASE 4.4
 
 - allow shorthand colors and better error handling, thanks to PR from Andreas Pakulat
