@@ -7,6 +7,19 @@
 
 class message_highlight extends rcube_plugin
 {
+  const PLUGIN_VERSION = '4.1.0';
+
+  public static function info()
+  {
+    return array(
+      'name' => 'message_highlight',
+      'vendor' => 'Melroy van den Berg',
+      'version' => self::PLUGIN_VERSION,
+      'license' => 'GPL-2.0',
+      'uri' => 'https://github.com/melroy89/message_highlight',
+    );
+  }
+
   public $task = 'mail|settings';
   private $rc;
   private $prefs;
