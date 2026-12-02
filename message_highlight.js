@@ -9,18 +9,32 @@ $(document).ready(function() {
     /* listen to receive row event after asking for another row */
     rcmail.addEventListener('plugin.mh_receive_row', mh_receive_row);
 
-    function toggleMatchField() {
-      $(this).closest('.mh_preferences_row').find('.mh_matches, .rcmfd_mh_input').parent().toggle(this.value !== 'unread');
-    }
-    $('.rcmfd_mh_header').each(toggleMatchField);
+    $('.rcmfd_mh_header').each(function() { mh_update_match(this); });
     $(document)
-      .on('change', '.rcmfd_mh_header', toggleMatchField)
+      .on('change', '.rcmfd_mh_header', function() { mh_update_match(this); })
+      .on('change', '.mh_operator', function() {
+        mh_update_match($(this).closest('.mh_preferences_row').find('.rcmfd_mh_header')[0]);
+      })
       .on('click', '.mh_delete', function() { mh_delete(this); })
       .on('click', '.mh_add', function() { mh_add(this); })
       .on('click', '.mh_up, .mh_down', function() { mh_move(this); });
     mh_update_priority();
   }
 });
+
+function mh_update_match(header) {
+  var row = $(header).closest('.mh_preferences_row');
+  var operator = row.find('.mh_operator');
+  var addressHeader = ['from', 'to', 'cc'].indexOf(header.value) !== -1;
+  operator.find('option[value!="contains"]').prop('disabled', !addressHeader);
+  if (!addressHeader) operator.val('contains');
+  row.find('.mh_operator_control').toggle(addressHeader);
+  row.find('.mh_subject_operator').toggle(header.value === 'subject');
+  row.find('.mh_match_value').toggle(header.value !== 'unread');
+  var input = row.find('.rcmfd_mh_input');
+  var examples = { address: 'billing@example.com', domain: 'example.com' };
+  input.attr('placeholder', examples[operator.val()] || input.attr('data-contains-example'));
+}
 
 /* insert row event to color a mail row */
 function mh_insert_row(evt) {
@@ -97,6 +111,7 @@ function mh_receive_row(data) {
 
   $(row).find('.mh_color_input').mColorPicker();
 
+  row.find('.rcmfd_mh_header').each(function() { mh_update_match(this); });
   mh_update_priority();
 
 }

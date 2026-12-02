@@ -1,0 +1,22 @@
+<?php
+$labels['mh_contains_example'] = '发票';
+$labels['mh_match_type'] = '匹配方式';
+$labels['mh_contains'] = '包含';
+$labels['mh_address'] = '电子邮件地址为';
+$labels['mh_domain'] = '域名为';
+$labels['invalidmatch'] = '请输入有效的电子邮件地址或域名。';
+$labels['mh_up'] = '上移';
+$labels['mh_down'] = '下移';
+$labels['mh_priority'] = '规则按从上到下的顺序检查。第一条匹配的规则决定颜色。';
+$labels['mh_edge'] = '在左侧用彩色边线显示高亮';
+$labels['mh_title'] = '邮件高亮';
+$labels['mh_matches'] = '匹配';
+$labels['mh_color'] = '颜色';
+$labels['mh_delete'] = '删除';
+$labels['mh_delete_description'] = '删除此规则';
+$labels['mh_add'] = '添加规则';
+$labels['mh_add_description'] = '在此规则下方添加一条规则';
+$labels['deleteconfirm'] = '确定要删除这条规则吗？';
+$labels['headererror'] = '邮件规则有误';
+$labels['inputempty'] = '一个或多个匹配条件为空';
+$labels['invalidcolor'] = '颜色无效';

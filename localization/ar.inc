@@ -1,0 +1,22 @@
+<?php
+$labels['mh_contains_example'] = 'فاتورة';
+$labels['mh_match_type'] = 'نوع المطابقة';
+$labels['mh_contains'] = 'يحتوي على';
+$labels['mh_address'] = 'عنوان البريد الإلكتروني يساوي';
+$labels['mh_domain'] = 'النطاق يساوي';
+$labels['invalidmatch'] = 'أدخل عنوان بريد إلكتروني أو نطاقًا صالحًا.';
+$labels['mh_up'] = 'نقل لأعلى';
+$labels['mh_down'] = 'نقل لأسفل';
+$labels['mh_priority'] = 'تُفحص القواعد من الأعلى إلى الأسفل. وتحدد أول قاعدة مطابقة اللون.';
+$labels['mh_edge'] = 'إظهار التمييز كحافة ملوّنة على اليسار';
+$labels['mh_title'] = 'تمييز الرسائل';
+$labels['mh_matches'] = 'يطابق';
+$labels['mh_color'] = 'اللون';
+$labels['mh_delete'] = 'حذف';
+$labels['mh_delete_description'] = 'حذف هذه القاعدة';
+$labels['mh_add'] = 'إضافة قاعدة';
+$labels['mh_add_description'] = 'إضافة قاعدة أسفل هذه القاعدة';
+$labels['deleteconfirm'] = 'هل تريد حذف هذه القاعدة؟';
+$labels['headererror'] = 'خطأ في قاعدة الرسائل';
+$labels['inputempty'] = 'شرط مطابقة واحد أو أكثر فارغ';
+$labels['invalidcolor'] = 'لون غير صالح';

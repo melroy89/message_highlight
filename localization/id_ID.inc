@@ -1,0 +1,22 @@
+<?php
+$labels['mh_contains_example'] = 'Faktur';
+$labels['mh_match_type'] = 'Jenis pencocokan';
+$labels['mh_contains'] = 'mengandung';
+$labels['mh_address'] = 'alamat email adalah';
+$labels['mh_domain'] = 'domain adalah';
+$labels['invalidmatch'] = 'Masukkan alamat email atau domain yang valid.';
+$labels['mh_up'] = 'Pindahkan ke atas';
+$labels['mh_down'] = 'Pindahkan ke bawah';
+$labels['mh_priority'] = 'Aturan diperiksa dari atas ke bawah. Aturan pertama yang cocok menentukan warna.';
+$labels['mh_edge'] = 'Tampilkan sorotan sebagai garis berwarna di sisi kiri';
+$labels['mh_title'] = 'Sorotan pesan';
+$labels['mh_matches'] = 'cocok dengan';
+$labels['mh_color'] = 'Warna';
+$labels['mh_delete'] = 'Hapus';
+$labels['mh_delete_description'] = 'Hapus aturan ini';
+$labels['mh_add'] = 'Tambah aturan';
+$labels['mh_add_description'] = 'Tambahkan aturan di bawah aturan ini';
+$labels['deleteconfirm'] = 'Hapus aturan ini?';
+$labels['headererror'] = 'Kesalahan pada aturan pesan';
+$labels['inputempty'] = 'Satu atau beberapa kriteria pencocokan kosong';
+$labels['invalidcolor'] = 'Warna tidak valid';

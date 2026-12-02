@@ -76,7 +76,7 @@ class message_highlight extends rcube_plugin
       foreach ($this->prefs as $rule) {
         if ($rule['header'] === 'unread') {
           $message->list_flags['extra_flags']['plugin_mh_unread'] ??= $rule['color'];
-        } elseif (mb_stripos(rcube_mime::decode_header($message->{$rule['header']}), $rule['input'], 0, 'UTF-8') !== false) {
+        } elseif ($this->matches_rule($message, $rule)) {
           $message->list_flags['extra_flags']['plugin_mh_color'] = $rule['color'];
           break;
         }
@@ -85,6 +85,30 @@ class message_highlight extends rcube_plugin
     return($p);
   }
 
+
+  private function matches_rule($message, $rule) {
+    $header = $message->{$rule['header']} ?? '';
+    $operator = $rule['operator'] ?? 'contains';
+    if ($operator === 'contains') {
+      return mb_stripos(rcube_mime::decode_header($header), $rule['input'], 0, 'UTF-8') !== false;
+    }
+    if (!in_array($rule['header'], ['from', 'to', 'cc'], true)) {
+      return false;
+    }
+
+    $expected = mb_strtolower(trim($rule['input']), 'UTF-8');
+    foreach (rcube_mime::decode_address_list($header, null, true, null, true) as $address) {
+      $address = mb_strtolower($address, 'UTF-8');
+      if ($operator === 'address' && $address === $expected) {
+        return true;
+      }
+      $at = strrpos($address, '@');
+      if ($operator === 'domain' && $at !== false && substr($address, $at + 1) === $expected) {
+        return true;
+      }
+    }
+    return false;
+  }
 
   // user preferences
   function mh_preferences($args) {
@@ -108,7 +132,7 @@ class message_highlight extends rcube_plugin
 
       foreach($prefs as $p) {
         $args['blocks']['mh_preferences']['options'][$i++] = array(
-          'content' => $this->mh_get_form_row($p['header'], $p['input'] ?? '', $p['color'], true)
+          'content' => $this->mh_get_form_row($p['header'], $p['input'] ?? '', $p['color'], true, $p['operator'] ?? 'contains')
         );
       }
 
@@ -128,7 +152,7 @@ class message_highlight extends rcube_plugin
   }
 
   // create a form row
-  function mh_get_form_row($header = 'from', $input = '', $color = '#ffffff', $delete = false) {
+  function mh_get_form_row($header = 'from', $input = '', $color = '#ffffff', $delete = false, $operator = 'contains') {
 
     // header select box
     $header_select = new html_select(array('name' => '_mh_header[]', 'class' => 'rcmfd_mh_header form-control custom-select pretty-select'));
@@ -139,8 +163,24 @@ class message_highlight extends rcube_plugin
 
     $header_select->add(rcube_utils::rep_specialchars_output($this->rc->gettext('unread')), 'unread');
 
+    $operator_select = new html_select([
+      'name' => '_mh_operator[]',
+      'class' => 'mh_operator form-control custom-select',
+      'aria-label' => $this->gettext('mh_match_type'),
+    ]);
+    foreach (['contains', 'address', 'domain'] as $match_type) {
+      $operator_select->add($this->gettext('mh_' . $match_type), $match_type);
+    }
+
     // input field
-    $input = new html_inputfield(array('name' => '_mh_input[]', 'class' => 'rcmfd_mh_input form-control', 'type' => 'text', 'autocomplete' => 'off', 'value' => $input));
+    $input = new html_inputfield([
+      'name' => '_mh_input[]',
+      'class' => 'rcmfd_mh_input form-control',
+      'type' => 'text',
+      'autocomplete' => 'off',
+      'value' => $input,
+      'data-contains-example' => $this->gettext('mh_contains_example'),
+    ]);
 
     // color box
     $color = html::tag('input', array('id' => uniqid() ,'name' => '_mh_color[]', 'class' => 'mh_color_input', 'value' => $color, 'data-text' => 'hidden', 'data-hex' => 'true'));
@@ -172,7 +212,9 @@ class message_highlight extends rcube_plugin
     $content = html::div('mh_preferences_row flex-wrap',
       html::div('mh_priority_controls', $move_buttons) .
       html::div('', $header_select->show($header)) .
-      html::div('ml-3 text-center', html::span('mh_matches', rcube_utils::rep_specialchars_output($this->gettext('mh_matches')))) .
+      html::div('ml-3 mh_operator_control', $operator_select->show($operator)) .
+      html::span(['class' => 'mh_subject_operator', 'style' => $header === 'subject' ? '' : 'display: none'],
+        rcube_utils::rep_specialchars_output($this->gettext('mh_contains'))) .
       html::div('ml-3 mh_match_value', $input->show()) .
       html::div('ml-3 mh_swatch_group',
         html::span('mh_color', rcube_utils::rep_specialchars_output($this->gettext('mh_color'))) . ' ' . $color) .
@@ -197,7 +239,7 @@ class message_highlight extends rcube_plugin
     if($args['section'] != 'mh_preferences') return;
 
     // Validate raw values before Roundcube can clean invalid UTF-8 into an empty rule.
-    $fields = ['_mh_header', '_mh_input', '_mh_color'];
+    $fields = ['_mh_header', '_mh_input', '_mh_color', '_mh_operator'];
     foreach ($fields as $field) {
       if (!array_key_exists($field, $_POST)) {
         continue;
@@ -215,6 +257,7 @@ class message_highlight extends rcube_plugin
     $headers = rcube_utils::get_input_value('_mh_header', rcube_utils::INPUT_POST, true);
     $inputs = rcube_utils::get_input_value('_mh_input', rcube_utils::INPUT_POST, true);
     $colors = rcube_utils::get_input_value('_mh_color', rcube_utils::INPUT_POST, true);
+    $operators = rcube_utils::get_input_value('_mh_operator', rcube_utils::INPUT_POST, true);
 
     if ($headers === null && $inputs === null && $colors === null) {
       $headers = $inputs = $colors = [];
@@ -225,12 +268,28 @@ class message_highlight extends rcube_plugin
       return $this->save_error($args, 'headererror');
     }
 
+    if ($operators !== null && (!is_array($operators) || count($operators) !== count($headers))) {
+      return $this->save_error($args, 'headererror');
+    }
+
     $prefs = [];
     foreach ($headers as $key => $header) {
       $input = $inputs[$key] ?? null;
       $color = $colors[$key] ?? null;
       if (!is_string($header) || !is_string($input) || !is_string($color)) {
         return $this->save_error($args, 'headererror');
+      }
+      $operator = $operators === null ? 'contains' : ($operators[$key] ?? null);
+      if (!in_array($operator, ['contains', 'address', 'domain'], true)
+          || ($operator !== 'contains' && !in_array($header, ['from', 'to', 'cc'], true))) {
+        return $this->save_error($args, 'headererror');
+      }
+      if ($operator !== 'contains') {
+        $input = trim($input);
+        $email = $operator === 'domain' ? 'scope@' . $input : $input;
+        if (!rcube_utils::check_email($email, false)) {
+          return $this->save_error($args, 'invalidmatch');
+        }
       }
       if ($header === 'unread') {
         $input = '';
@@ -243,7 +302,7 @@ class message_highlight extends rcube_plugin
       if (!preg_match('/^#(?:[0-9a-f]{3,4}|[0-9a-f]{6})$/iD', $color)) {
         return $this->save_error($args, 'invalidcolor');
       }
-      $prefs[] = array('header' => $header, 'input' => $input, 'color' => $color);
+      $prefs[] = array('header' => $header, 'input' => $input, 'color' => $color, 'operator' => $operator);
     }
 
     if ($this->local_skin_path() === 'skins/elastic') {

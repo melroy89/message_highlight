@@ -1,0 +1,22 @@
+<?php
+$labels['mh_contains_example'] = 'चालान';
+$labels['mh_match_type'] = 'मिलान का प्रकार';
+$labels['mh_contains'] = 'में शामिल है';
+$labels['mh_address'] = 'ईमेल पता है';
+$labels['mh_domain'] = 'डोमेन है';
+$labels['invalidmatch'] = 'मान्य ईमेल पता या डोमेन दर्ज करें।';
+$labels['mh_up'] = 'ऊपर ले जाएँ';
+$labels['mh_down'] = 'नीचे ले जाएँ';
+$labels['mh_priority'] = 'नियमों की जाँच ऊपर से नीचे की जाती है। मेल खाने वाला पहला नियम रंग तय करता है।';
+$labels['mh_edge'] = 'हाइलाइट को बाईं ओर रंगीन किनारे के रूप में दिखाएँ';
+$labels['mh_title'] = 'संदेश हाइलाइट';
+$labels['mh_matches'] = 'से मेल खाता है';
+$labels['mh_color'] = 'रंग';
+$labels['mh_delete'] = 'हटाएँ';
+$labels['mh_delete_description'] = 'यह नियम हटाएँ';
+$labels['mh_add'] = 'नियम जोड़ें';
+$labels['mh_add_description'] = 'इस नियम के नीचे एक नियम जोड़ें';
+$labels['deleteconfirm'] = 'क्या आप यह नियम हटाना चाहते हैं?';
+$labels['headererror'] = 'संदेश के नियम में त्रुटि';
+$labels['inputempty'] = 'मिलान की एक या अधिक शर्तें खाली हैं';
+$labels['invalidcolor'] = 'अमान्य रंग';

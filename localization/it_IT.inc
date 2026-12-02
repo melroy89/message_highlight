@@ -1,4 +1,10 @@
 <?php
+$labels['mh_contains_example'] = 'Fattura';
+$labels['mh_match_type'] = 'Tipo di corrispondenza';
+$labels['mh_contains'] = 'contiene';
+$labels['mh_address'] = 'indirizzo email uguale a';
+$labels['mh_domain'] = 'dominio uguale a';
+$labels['invalidmatch'] = 'Inserisci un indirizzo email o un dominio valido.';
 $labels['mh_edge'] = 'Mostra le evidenziazioni come bordo sinistro colorato';
 $labels['mh_up'] = 'Sposta su';
 $labels['mh_down'] = 'Sposta giù';
@@ -7,9 +13,9 @@ $labels['mh_title'] = 'Evidenzia messaggi';
 $labels['mh_matches'] = 'corrisponde a';
 $labels['mh_color'] = 'Colore';
 $labels['mh_delete'] = 'Cancella';
-$labels['mh_delete_description'] = 'Cancella questa linea';
-$labels['mh_add'] = 'Aggiungi riga';
-$labels['mh_add_description'] = 'Aggiungi una riga ulteriore sotto questa riga';
+$labels['mh_delete_description'] = 'Elimina questa regola';
+$labels['mh_add'] = 'Aggiungi regola';
+$labels['mh_add_description'] = 'Aggiungi una regola sotto questa';
 $labels['deleteconfirm'] = 'Vuoi veramente cancellare questa regola?';
 
 // these should never happen, but add anyways

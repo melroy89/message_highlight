@@ -6,6 +6,8 @@ With this plugin you can colorize the message index rows based on specific crite
 
 In **Settings → Message Highlights**, arrange rules in priority order. The first matching rule supplies the colour. Choose **Unread** to highlight unread messages without entering any text. Marking a message read immediately reveals the next matching colour or the normal row style.
 
+Address rules for **From**, **To** and **Cc** support **contains**, **email address is** and **domain is**. Exact modes ignore display names and match any address in the selected header. Domain matching excludes subdomains and similar domains such as `notexample.com`. Existing rules keep their contains matching.
+
 In Elastic, choose **Show highlights as a coloured left edge** for a subtle marker. Full-row highlights automatically use dark or light text for contrast.
 
 ## Install

@@ -1,0 +1,22 @@
+<?php
+$labels['mh_contains_example'] = '請求書';
+$labels['mh_match_type'] = '一致条件';
+$labels['mh_contains'] = 'を含む';
+$labels['mh_address'] = 'メールアドレスが一致';
+$labels['mh_domain'] = 'ドメインが一致';
+$labels['invalidmatch'] = '有効なメールアドレスまたはドメインを入力してください。';
+$labels['mh_up'] = '上へ移動';
+$labels['mh_down'] = '下へ移動';
+$labels['mh_priority'] = 'ルールは上から順に確認されます。最初に一致したルールで色が決まります。';
+$labels['mh_edge'] = '左端の色付きラインで強調表示する';
+$labels['mh_title'] = 'メッセージの強調表示';
+$labels['mh_matches'] = 'に一致';
+$labels['mh_color'] = '色';
+$labels['mh_delete'] = '削除';
+$labels['mh_delete_description'] = 'このルールを削除';
+$labels['mh_add'] = 'ルールを追加';
+$labels['mh_add_description'] = 'このルールの下にルールを追加';
+$labels['deleteconfirm'] = 'このルールを削除しますか？';
+$labels['headererror'] = 'メッセージルールにエラーがあります';
+$labels['inputempty'] = '空の一致条件があります';
+$labels['invalidcolor'] = '無効な色です';

@@ -1,0 +1,22 @@
+<?php
+$labels['mh_contains_example'] = 'চালান';
+$labels['mh_match_type'] = 'মিলের ধরন';
+$labels['mh_contains'] = 'এর মধ্যে আছে';
+$labels['mh_address'] = 'ইমেইল ঠিকানা হলো';
+$labels['mh_domain'] = 'ডোমেইন হলো';
+$labels['invalidmatch'] = 'একটি বৈধ ইমেইল ঠিকানা বা ডোমেইন লিখুন।';
+$labels['mh_up'] = 'উপরে সরান';
+$labels['mh_down'] = 'নিচে সরান';
+$labels['mh_priority'] = 'নিয়মগুলো উপর থেকে নিচে যাচাই করা হয়। প্রথম যে নিয়মটি মেলে সেটিই রং নির্ধারণ করে।';
+$labels['mh_edge'] = 'বাম পাশে রঙিন রেখা দিয়ে হাইলাইট দেখান';
+$labels['mh_title'] = 'বার্তা হাইলাইট';
+$labels['mh_matches'] = 'এর সঙ্গে মেলে';
+$labels['mh_color'] = 'রং';
+$labels['mh_delete'] = 'মুছুন';
+$labels['mh_delete_description'] = 'এই নিয়মটি মুছুন';
+$labels['mh_add'] = 'নিয়ম যোগ করুন';
+$labels['mh_add_description'] = 'এই নিয়মের নিচে একটি নিয়ম যোগ করুন';
+$labels['deleteconfirm'] = 'আপনি কি এই নিয়মটি মুছতে চান?';
+$labels['headererror'] = 'বার্তার নিয়মে ত্রুটি';
+$labels['inputempty'] = 'মিলের এক বা একাধিক শর্ত খালি';
+$labels['invalidcolor'] = 'অবৈধ রং';

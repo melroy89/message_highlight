@@ -3,6 +3,9 @@ CHANGELOG message_highlight
 
 RELEASE 4.1.0
 
+- Match exact email addresses or domains in From, To and Cc rules.
+- Show localized match examples and simplify the Subject rule editor.
+- Add Arabic, Bengali, Hindi, Indonesian, Japanese, Simplified Chinese and Spanish translations.
 - Reject malformed UTF-8 rule text before cleaning can turn it into an empty rule.
 - Move rules up or down in Settings to change which matching rule takes priority.
 - Preserve angle brackets in match text and match accented letters case-insensitively.
