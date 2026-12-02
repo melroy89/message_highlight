@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Дали навистина сакате да го �
 $labels['headererror'] = 'Грешка во правилото за пораки';
 $labels['inputempty'] = 'Еден или повеќе од вашите натпревари се празни';
 $labels['invalidcolor'] = 'Неважечка боја';
-?>
+$labels['mh_contains_example'] = 'Фактура';
+$labels['mh_match_type'] = 'Тип на совпаѓање';
+$labels['mh_contains'] = 'содржи';
+$labels['mh_address'] = 'адресата за е-пошта е';
+$labels['mh_domain'] = 'доменот е';
+$labels['invalidmatch'] = 'Внесете важечка адреса за е-пошта или домен.';
+$labels['mh_up'] = 'Премести нагоре';
+$labels['mh_down'] = 'Премести надолу';
+$labels['mh_priority'] = 'Правилата се проверуваат одгоре надолу. Првото правило што се совпаѓа ја одредува бојата.';
+$labels['mh_edge'] = 'Прикажи го истакнувањето како обоен лев раб';

@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'Viestin kohokohdat';
+$labels['mh_title'] = 'Viestien korostus';
 $labels['mh_matches'] = 'vastaa';
-$labels['mh_color'] = 'väri';
-$labels['mh_delete'] = 'poista';
-$labels['mh_delete_description'] = 'Poistetaan tämä rivi';
-$labels['mh_add'] = 'lisää rivi';
-$labels['mh_add_description'] = 'Lisää ylimääräinen rivi tämän rivin alle';
-$labels['deleteconfirm'] = 'Haluatko todella poistaa tämän säännön?';
+$labels['mh_color'] = 'Väri';
+$labels['mh_delete'] = 'Poista';
+$labels['mh_delete_description'] = 'Poista tämä sääntö';
+$labels['mh_add'] = 'Lisää sääntö';
+$labels['mh_add_description'] = 'Lisää sääntö tämän alapuolelle';
+$labels['deleteconfirm'] = 'Haluatko varmasti poistaa tämän säännön?';
 $labels['headererror'] = 'Virhe viestisäännössä';
-$labels['inputempty'] = 'Yksi tai useampi otteluistasi on tyhjä';
-$labels['invalidcolor'] = 'Väärä väri';
-?>
+$labels['inputempty'] = 'Yksi tai useampi vastaavuusehto on tyhjä';
+$labels['invalidcolor'] = 'Virheellinen väri';
+$labels['mh_contains_example'] = 'Lasku';
+$labels['mh_match_type'] = 'Vastaavuuden tyyppi';
+$labels['mh_contains'] = 'sisältää';
+$labels['mh_address'] = 'sähköpostiosoite on';
+$labels['mh_domain'] = 'verkkotunnus on';
+$labels['invalidmatch'] = 'Anna kelvollinen sähköpostiosoite tai verkkotunnus.';
+$labels['mh_up'] = 'Siirrä ylös';
+$labels['mh_down'] = 'Siirrä alas';
+$labels['mh_priority'] = 'Säännöt tarkistetaan ylhäältä alas. Ensimmäinen täsmäävä sääntö määrää värin.';
+$labels['mh_edge'] = 'Näytä korostukset värillisenä vasempana reunana';

@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'A dëshironi me të vërtetë të fshini këtë rreg
 $labels['headererror'] = 'Gabim në rregullën e mesazhit';
 $labels['inputempty'] = 'Një ose më shumë nga përputhjet tuaja janë bosh';
 $labels['invalidcolor'] = 'Ngjyrë e pavlefshme';
-?>
+$labels['mh_contains_example'] = 'Faturë';
+$labels['mh_match_type'] = 'Lloji i përputhjes';
+$labels['mh_contains'] = 'përmban';
+$labels['mh_address'] = 'adresa e emailit është';
+$labels['mh_domain'] = 'domeni është';
+$labels['invalidmatch'] = 'Shkruani një adresë emaili ose domen të vlefshëm.';
+$labels['mh_up'] = 'Zhvendos lart';
+$labels['mh_down'] = 'Zhvendos poshtë';
+$labels['mh_priority'] = 'Rregullat kontrollohen nga lart poshtë. Rregulli i parë që përputhet përcakton ngjyrën.';
+$labels['mh_edge'] = 'Shfaq theksimet si një skaj të majtë me ngjyrë';

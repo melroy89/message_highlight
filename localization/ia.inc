@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: ia
- * Language: Interlingua
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'Evidentia de messages';
+$labels['mh_matches'] = 'corresponde a';
+$labels['mh_color'] = 'Color';
+$labels['mh_delete'] = 'Deler';
+$labels['mh_delete_description'] = 'Deler iste regula';
+$labels['mh_add'] = 'Adder regula';
+$labels['mh_add_description'] = 'Adder un regula sub iste';
+$labels['deleteconfirm'] = 'Vole tu vermente deler iste regula?';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'Error in le regula de messages';
+$labels['inputempty'] = 'Un o plure criterios de correspondentia es vacue';
+$labels['invalidcolor'] = 'Color invalide';
 
-?>
+$labels['mh_contains_example'] = 'Factura';
+$labels['mh_match_type'] = 'Typo de correspondentia';
+$labels['mh_contains'] = 'contine';
+$labels['mh_address'] = 'le adresse de e-posta es';
+$labels['mh_domain'] = 'le dominio es';
+$labels['invalidmatch'] = 'Insere un adresse de e-posta o un dominio valide.';
+$labels['mh_up'] = 'Mover in alto';
+$labels['mh_down'] = 'Mover in basso';
+$labels['mh_priority'] = 'Le regulas es verificate de alto a basso. Le prime regula correspondente determina le color.';
+$labels['mh_edge'] = 'Monstrar le evidentias como un bordo sinistre colorate';

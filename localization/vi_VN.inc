@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Bạn thực sự muốn xóa quy tắc này sao?';
 $labels['headererror'] = 'Lỗi trong quy tắc tin nhắn';
 $labels['inputempty'] = 'Một hoặc nhiều kết quả khớp của bạn trống';
 $labels['invalidcolor'] = 'Màu không hợp lệ';
-?>
+$labels['mh_contains_example'] = 'Hóa đơn';
+$labels['mh_match_type'] = 'Kiểu khớp';
+$labels['mh_contains'] = 'chứa';
+$labels['mh_address'] = 'địa chỉ email là';
+$labels['mh_domain'] = 'tên miền là';
+$labels['invalidmatch'] = 'Nhập địa chỉ email hoặc tên miền hợp lệ.';
+$labels['mh_up'] = 'Di chuyển lên';
+$labels['mh_down'] = 'Di chuyển xuống';
+$labels['mh_priority'] = 'Các quy tắc được kiểm tra từ trên xuống dưới. Quy tắc khớp đầu tiên quyết định màu.';
+$labels['mh_edge'] = 'Hiển thị phần tô sáng dưới dạng viền màu bên trái';

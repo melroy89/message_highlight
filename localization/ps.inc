@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'ایا تاسو رښتیا غواړئ دا قاعد�
 $labels['headererror'] = 'د پیغام په قاعده کې تېروتنه';
 $labels['inputempty'] = 'ستاسو یو یا ډېر میچونه تش دي';
 $labels['invalidcolor'] = 'غلط رنګ';
-?>
+$labels['mh_contains_example'] = 'بل';
+$labels['mh_match_type'] = 'د سمون ډول';
+$labels['mh_contains'] = 'لري';
+$labels['mh_address'] = 'د برېښنالیک پته دا ده';
+$labels['mh_domain'] = 'ډومېن دا دی';
+$labels['invalidmatch'] = 'د برېښنالیک سمه پته یا سم ډومېن ولیکئ.';
+$labels['mh_up'] = 'پورته یې یوسئ';
+$labels['mh_down'] = 'ښکته یې یوسئ';
+$labels['mh_priority'] = 'قاعدې له پورته څخه ښکته کتل کېږي. لومړۍ برابره قاعده رنګ ټاکي.';
+$labels['mh_edge'] = 'روښانه کول د کیڼې رنګینې څنډې په توګه وښایئ';

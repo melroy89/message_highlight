@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'Høydepunkter i meldingen';
-$labels['mh_matches'] = 'fyrstikker';
-$labels['mh_color'] = 'farge';
-$labels['mh_delete'] = 'slette';
-$labels['mh_delete_description'] = 'Slett denne linjen';
-$labels['mh_add'] = 'legg til rad';
-$labels['mh_add_description'] = 'Legg til en ekstra rad under denne raden';
-$labels['deleteconfirm'] = 'Vil du virkelig slette denne regelen?';
+$labels['mh_title'] = 'Framheving av meldingar';
+$labels['mh_matches'] = 'samsvarar med';
+$labels['mh_color'] = 'Farge';
+$labels['mh_delete'] = 'Slett';
+$labels['mh_delete_description'] = 'Slett denne regelen';
+$labels['mh_add'] = 'Legg til regel';
+$labels['mh_add_description'] = 'Legg til ein regel under denne';
+$labels['deleteconfirm'] = 'Vil du verkeleg slette denne regelen?';
 $labels['headererror'] = 'Feil i meldingsregel';
-$labels['inputempty'] = 'En eller flere av fyrstikkene dine er tomme';
+$labels['inputempty'] = 'Eitt eller fleire samsvarskriterium er tomme';
 $labels['invalidcolor'] = 'Ugyldig farge';
-?>
+$labels['mh_contains_example'] = 'Faktura';
+$labels['mh_match_type'] = 'Samsvarstype';
+$labels['mh_contains'] = 'inneheld';
+$labels['mh_address'] = 'e-postadressa er';
+$labels['mh_domain'] = 'domenet er';
+$labels['invalidmatch'] = 'Skriv inn ei gyldig e-postadresse eller eit gyldig domene.';
+$labels['mh_up'] = 'Flytt opp';
+$labels['mh_down'] = 'Flytt ned';
+$labels['mh_priority'] = 'Reglar vert kontrollerte ovanfrå og ned. Den første regelen som samsvarar, avgjer fargen.';
+$labels['mh_edge'] = 'Vis utheving som ein farga venstrekant';

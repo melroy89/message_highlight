@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: ku
- * Language: Kurdish (Kurmancî)
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'Nîşankirina peyaman';
+$labels['mh_matches'] = 'li hev tê digel';
+$labels['mh_color'] = 'Reng';
+$labels['mh_delete'] = 'Jê bibe';
+$labels['mh_delete_description'] = 'Vê rêzikê jê bibe';
+$labels['mh_add'] = 'Rêzik lê zêde bike';
+$labels['mh_add_description'] = 'Li bin vê rêzikê rêzikeke din lê zêde bike';
+$labels['deleteconfirm'] = 'Tu bi rastî dixwazî vê rêzikê jê bibî?';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'Di rêzika peyamê de çewtî heye';
+$labels['inputempty'] = 'Yek an çend pîvanên lihevhatinê vala ne';
+$labels['invalidcolor'] = 'Rengê nederbasdar';
 
-?>
+$labels['mh_contains_example'] = 'Fatûre';
+$labels['mh_match_type'] = 'Cureyê lihevhatinê';
+$labels['mh_contains'] = 'dihewîne';
+$labels['mh_address'] = 'navnîşana e-nameyê ev e';
+$labels['mh_domain'] = 'domaîn ev e';
+$labels['invalidmatch'] = 'Navnîşaneke e-nameyê an domaîneke derbasdar binivîse.';
+$labels['mh_up'] = 'Bibe jor';
+$labels['mh_down'] = 'Bibe jêr';
+$labels['mh_priority'] = 'Rêzik ji jor ber bi jêr ve tên kontrolkirin. Rêzika yekem a lihevhatî rengê diyar dike.';
+$labels['mh_edge'] = 'Nîşankirinan wekî kêlekeke çepê ya rengîn nîşan bide';

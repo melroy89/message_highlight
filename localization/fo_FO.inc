@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: fo_FO
- * Language: Faroese (Føroyskt)
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'Framhevjing av boðum';
+$labels['mh_matches'] = 'samsvarar við';
+$labels['mh_color'] = 'Litur';
+$labels['mh_delete'] = 'Strika';
+$labels['mh_delete_description'] = 'Strika hesa regluna';
+$labels['mh_add'] = 'Legg reglu afturat';
+$labels['mh_add_description'] = 'Legg eina reglu afturat undir hesi';
+$labels['deleteconfirm'] = 'Vilt tú veruliga strika hesa regluna?';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'Villa í boðreglu';
+$labels['inputempty'] = 'Ein ella fleiri samsvarstreytir eru tómar';
+$labels['invalidcolor'] = 'Ógildugur litur';
 
-?>
+$labels['mh_contains_example'] = 'Rokning';
+$labels['mh_match_type'] = 'Samsvarsslag';
+$labels['mh_contains'] = 'inniheldur';
+$labels['mh_address'] = 'teldupostadressan er';
+$labels['mh_domain'] = 'økið er';
+$labels['invalidmatch'] = 'Skriva eina gilduga teldupostadressu ella eitt gildugt øki.';
+$labels['mh_up'] = 'Flyt upp';
+$labels['mh_down'] = 'Flyt niður';
+$labels['mh_priority'] = 'Reglur verða kannaðar omanífrá og niður. Fyrsta reglan, ið samsvarar, ásetur litin.';
+$labels['mh_edge'] = 'Vís framhevjing sum ein litaðan vinstra kant';

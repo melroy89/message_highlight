@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'הודעות חשובות';
-$labels['mh_matches'] = 'התאמות';
+$labels['mh_title'] = 'הדגשת הודעות';
+$labels['mh_matches'] = 'תואם ל־';
 $labels['mh_color'] = 'צבע';
-$labels['mh_delete'] = 'מחק';
-$labels['mh_delete_description'] = 'מחק שורה זו';
-$labels['mh_add'] = 'הוסף שורה';
-$labels['mh_add_description'] = 'הוסף שורה נוספת מתחת לשורה זו';
-$labels['deleteconfirm'] = 'האם אתה באמת רוצה למחוק כלל זה?';
-$labels['headererror'] = 'שגיאה בכלל הודעה';
-$labels['inputempty'] = 'אחד או יותר מההתאמות שלך ריקות';
-$labels['invalidcolor'] = 'צבע לא חוקי';
-?>
+$labels['mh_delete'] = 'מחיקה';
+$labels['mh_delete_description'] = 'מחיקת כלל זה';
+$labels['mh_add'] = 'הוספת כלל';
+$labels['mh_add_description'] = 'הוספת כלל מתחת לכלל זה';
+$labels['deleteconfirm'] = 'האם למחוק כלל זה?';
+$labels['headererror'] = 'שגיאה בכלל הודעות';
+$labels['inputempty'] = 'קריטריון התאמה אחד או יותר ריקים';
+$labels['invalidcolor'] = 'צבע לא תקין';
+$labels['mh_contains_example'] = 'חשבונית';
+$labels['mh_match_type'] = 'סוג התאמה';
+$labels['mh_contains'] = 'מכיל';
+$labels['mh_address'] = 'כתובת הדוא״ל היא';
+$labels['mh_domain'] = 'שם המתחם הוא';
+$labels['invalidmatch'] = 'יש להזין כתובת דוא״ל או שם מתחם תקינים.';
+$labels['mh_up'] = 'הזזה למעלה';
+$labels['mh_down'] = 'הזזה למטה';
+$labels['mh_priority'] = 'הכללים נבדקים מלמעלה למטה. הכלל התואם הראשון קובע את הצבע.';
+$labels['mh_edge'] = 'הצגת ההדגשה כפס צבעוני בצד שמאל';

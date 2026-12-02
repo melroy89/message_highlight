@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'คุณต้องการจะลบกฎน�
 $labels['headererror'] = 'ข้อผิดพลาดในกฎการตรวจสอบข้อความ';
 $labels['inputempty'] = 'หนึ่งหรือมากกว่าหนึ่งคู่ของคุณว่างเปล่า';
 $labels['invalidcolor'] = 'สีไม่ถูกต้อง';
-?>
+$labels['mh_contains_example'] = 'ใบแจ้งหนี้';
+$labels['mh_match_type'] = 'ประเภทการจับคู่';
+$labels['mh_contains'] = 'มี';
+$labels['mh_address'] = 'ที่อยู่อีเมลคือ';
+$labels['mh_domain'] = 'โดเมนคือ';
+$labels['invalidmatch'] = 'ป้อนที่อยู่อีเมลหรือโดเมนที่ถูกต้อง';
+$labels['mh_up'] = 'เลื่อนขึ้น';
+$labels['mh_down'] = 'เลื่อนลง';
+$labels['mh_priority'] = 'ตรวจสอบกฎจากบนลงล่าง กฎแรกที่ตรงกันจะเป็นตัวกำหนดสี';
+$labels['mh_edge'] = 'แสดงการเน้นเป็นขอบด้านซ้ายที่มีสี';

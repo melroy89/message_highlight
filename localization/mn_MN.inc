@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Та үнэхээр энэ дүрмийг устга
 $labels['headererror'] = 'Мессежийн дүрэмд алдаа';
 $labels['inputempty'] = 'Таны нэг буюу хэд хэдэн таарсан зүйл хоосон байна';
 $labels['invalidcolor'] = 'Хүчин төгөлдөр бус өнгө';
-?>
+$labels['mh_contains_example'] = 'Нэхэмжлэх';
+$labels['mh_match_type'] = 'Тохирох төрөл';
+$labels['mh_contains'] = 'агуулсан';
+$labels['mh_address'] = 'имэйл хаяг нь';
+$labels['mh_domain'] = 'домэйн нь';
+$labels['invalidmatch'] = 'Хүчинтэй имэйл хаяг эсвэл домэйн оруулна уу.';
+$labels['mh_up'] = 'Дээш зөөх';
+$labels['mh_down'] = 'Доош зөөх';
+$labels['mh_priority'] = 'Дүрмүүдийг дээрээс доош шалгана. Эхний тохирсон дүрэм өнгийг тогтооно.';
+$labels['mh_edge'] = 'Тодруулгыг зүүн талын өнгөт хүрээгээр харуулах';

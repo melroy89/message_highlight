@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Vai jūs patiešām vēlaties dzēst šo noteikumu?'
 $labels['headererror'] = 'Kļūda ziņojuma noteikumā';
 $labels['inputempty'] = 'Viens vai vairāki jūsu mači ir tukši';
 $labels['invalidcolor'] = 'Nederīga krāsa';
-?>
+$labels['mh_contains_example'] = 'Rēķins';
+$labels['mh_match_type'] = 'Atbilstības veids';
+$labels['mh_contains'] = 'satur';
+$labels['mh_address'] = 'e-pasta adrese ir';
+$labels['mh_domain'] = 'domēns ir';
+$labels['invalidmatch'] = 'Ievadiet derīgu e-pasta adresi vai domēnu.';
+$labels['mh_up'] = 'Pārvietot augšup';
+$labels['mh_down'] = 'Pārvietot lejup';
+$labels['mh_priority'] = 'Noteikumi tiek pārbaudīti no augšas uz leju. Pirmais atbilstošais noteikums nosaka krāsu.';
+$labels['mh_edge'] = 'Rādīt izcēlumu kā krāsainu kreiso malu';

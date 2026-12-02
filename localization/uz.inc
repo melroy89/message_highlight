@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Siz haqiqatan ham bu qoidani o\'chirmoqchimisiz?';
 $labels['headererror'] = 'Xabar qoidasida xato';
 $labels['inputempty'] = 'Sizning mos keluvchilaringizdan biri yoki bir nechtasi bo\'sh';
 $labels['invalidcolor'] = 'Noto\'g\'ri rang';
-?>
+$labels['mh_contains_example'] = 'Hisob-faktura';
+$labels['mh_match_type'] = 'Moslik turi';
+$labels['mh_contains'] = 'o‘z ichiga oladi';
+$labels['mh_address'] = 'elektron pochta manzili';
+$labels['mh_domain'] = 'domen';
+$labels['invalidmatch'] = 'Yaroqli elektron pochta manzili yoki domen kiriting.';
+$labels['mh_up'] = 'Yuqoriga ko‘chirish';
+$labels['mh_down'] = 'Pastga ko‘chirish';
+$labels['mh_priority'] = 'Qoidalar yuqoridan pastga tekshiriladi. Birinchi mos kelgan qoida rangni belgilaydi.';
+$labels['mh_edge'] = 'Ajratishni chap tomondagi rangli chegara sifatida ko‘rsatish';

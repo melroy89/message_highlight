@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Наистина ли искате да изтрие
 $labels['headererror'] = 'Грешка в правилото за съобщения';
 $labels['inputempty'] = 'Едно или повече от съвпаденията ви са празни';
 $labels['invalidcolor'] = 'Невалиден цвят';
-?>
+$labels['mh_contains_example'] = 'Фактура';
+$labels['mh_match_type'] = 'Тип съвпадение';
+$labels['mh_contains'] = 'съдържа';
+$labels['mh_address'] = 'имейл адресът е';
+$labels['mh_domain'] = 'домейнът е';
+$labels['invalidmatch'] = 'Въведете валиден имейл адрес или домейн.';
+$labels['mh_up'] = 'Премести нагоре';
+$labels['mh_down'] = 'Премести надолу';
+$labels['mh_priority'] = 'Правилата се проверяват отгоре надолу. Първото съвпадащо правило определя цвета.';
+$labels['mh_edge'] = 'Показвай открояването като цветна лява граница';

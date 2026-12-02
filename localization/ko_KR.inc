@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = '이 규칙을 정말 삭제하시겠습니까?';
 $labels['headererror'] = '메시지 규칙에 오류 발생';
 $labels['inputempty'] = '하나 이상의 경기가 비어 있습니다';
 $labels['invalidcolor'] = '잘못된 색상';
-?>
+$labels['mh_contains_example'] = '청구서';
+$labels['mh_match_type'] = '일치 유형';
+$labels['mh_contains'] = '포함';
+$labels['mh_address'] = '이메일 주소가 다음과 같음';
+$labels['mh_domain'] = '도메인이 다음과 같음';
+$labels['invalidmatch'] = '올바른 이메일 주소 또는 도메인을 입력하세요.';
+$labels['mh_up'] = '위로 이동';
+$labels['mh_down'] = '아래로 이동';
+$labels['mh_priority'] = '규칙은 위에서 아래로 확인합니다. 처음 일치하는 규칙이 색상을 결정합니다.';
+$labels['mh_edge'] = '강조 표시를 왼쪽의 색상 테두리로 표시';

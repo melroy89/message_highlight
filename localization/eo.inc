@@ -1,14 +1,23 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Elstaraĵoj de la mesaĝo';
-$labels['mh_matches'] = 'matĉoj';
+$labels['mh_matches'] = 'kongruas kun';
 $labels['mh_color'] = 'koloro';
 $labels['mh_delete'] = 'forigi';
-$labels['mh_delete_description'] = 'Forigu ĉi tiun linion';
-$labels['mh_add'] = 'aldoni viron';
-$labels['mh_add_description'] = 'Aldonu kroman vicon sub ĉi tiu vico.';
+$labels['mh_delete_description'] = 'Forigi ĉi tiun regulon';
+$labels['mh_add'] = 'Aldoni regulon';
+$labels['mh_add_description'] = 'Aldoni regulon sub ĉi tiu';
 $labels['deleteconfirm'] = 'Ĉu vi vere volas forigi ĉi tiun regulon?';
 $labels['headererror'] = 'Eraro en mesaĝa regulo';
 $labels['inputempty'] = 'Unu aŭ pluraj el viaj matĉoj estas malplenaj.';
 $labels['invalidcolor'] = 'Nevalida koloro';
-?>
+$labels['mh_contains_example'] = 'Fakturo';
+$labels['mh_match_type'] = 'Tipo de kongruo';
+$labels['mh_contains'] = 'enhavas';
+$labels['mh_address'] = 'retpoŝta adreso estas';
+$labels['mh_domain'] = 'domajno estas';
+$labels['invalidmatch'] = 'Enigu validan retpoŝtan adreson aŭ domajnon.';
+$labels['mh_up'] = 'Movi supren';
+$labels['mh_down'] = 'Movi malsupren';
+$labels['mh_priority'] = 'Reguloj estas kontrolataj de supre malsupren. La unua kongrua regulo difinas la koloron.';
+$labels['mh_edge'] = 'Montri emfazon kiel koloran maldekstran randon';

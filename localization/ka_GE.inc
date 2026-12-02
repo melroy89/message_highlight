@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'ნამდვილად გსურთ ამ �
 $labels['headererror'] = 'შეცდომა შეტყობინების წესში';
 $labels['inputempty'] = 'თქვენი ერთი ან მეტი მატჩი ცარიელია';
 $labels['invalidcolor'] = 'არასწორი ფერი';
-?>
+$labels['mh_contains_example'] = 'ინვოისი';
+$labels['mh_match_type'] = 'დამთხვევის ტიპი';
+$labels['mh_contains'] = 'შეიცავს';
+$labels['mh_address'] = 'ელფოსტის მისამართია';
+$labels['mh_domain'] = 'დომენია';
+$labels['invalidmatch'] = 'შეიყვანეთ მოქმედი ელფოსტის მისამართი ან დომენი.';
+$labels['mh_up'] = 'ზემოთ გადატანა';
+$labels['mh_down'] = 'ქვემოთ გადატანა';
+$labels['mh_priority'] = 'წესები მოწმდება ზემოდან ქვემოთ. ფერს განსაზღვრავს პირველი შესაბამისი წესი.';
+$labels['mh_edge'] = 'გამოყოფის ჩვენება ფერადი მარცხენა კიდის სახით';

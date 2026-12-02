@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Ar tikrai norite ištrinti šią taisyklę?';
 $labels['headererror'] = 'Klaida pranešimo taisyklėje';
 $labels['inputempty'] = 'Vienas ar daugiau jūsų atitikmenų yra tušti';
 $labels['invalidcolor'] = 'Netinkama spalva';
-?>
+$labels['mh_contains_example'] = 'Sąskaita';
+$labels['mh_match_type'] = 'Atitikties tipas';
+$labels['mh_contains'] = 'turi';
+$labels['mh_address'] = 'el. pašto adresas yra';
+$labels['mh_domain'] = 'domenas yra';
+$labels['invalidmatch'] = 'Įveskite tinkamą el. pašto adresą arba domeną.';
+$labels['mh_up'] = 'Perkelti aukštyn';
+$labels['mh_down'] = 'Perkelti žemyn';
+$labels['mh_priority'] = 'Taisyklės tikrinamos iš viršaus į apačią. Pirmoji atitinkanti taisyklė nustato spalvą.';
+$labels['mh_edge'] = 'Rodyti paryškinimą kaip spalvotą kairįjį kraštą';

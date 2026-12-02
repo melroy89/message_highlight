@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Ha fellout a ra deoc\'h da vat diverkañ ar reolenn-
 $labels['headererror'] = 'Fazi er reolenn gemennadenn';
 $labels['inputempty'] = 'Unan pe meur a hini eus ho kenglotadurioù zo goullo.';
 $labels['invalidcolor'] = 'Liv direizh';
-?>
+$labels['mh_contains_example'] = 'Fakturenn';
+$labels['mh_match_type'] = 'Seurt kenglotadur';
+$labels['mh_contains'] = 'a endalc\'h';
+$labels['mh_address'] = 'ar chomlec\'h postel zo';
+$labels['mh_domain'] = 'an domani zo';
+$labels['invalidmatch'] = 'Lakait ur chomlec\'h postel pe un domani reizh.';
+$labels['mh_up'] = 'Dilec\'hiañ war-du an nec\'h';
+$labels['mh_down'] = 'Dilec\'hiañ war-du an traoñ';
+$labels['mh_priority'] = 'Gwiriet e vez ar reolennoù eus an nec\'h d\'an traoñ. Ar reolenn gentañ a glot a dermen al liv.';
+$labels['mh_edge'] = 'Diskouez ar sklêrijennoù evel ur vevenn livet a-gleiz';

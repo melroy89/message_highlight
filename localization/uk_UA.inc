@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Ви дійсно хочете видалити це
 $labels['headererror'] = 'Помилка в правилі повідомлення';
 $labels['inputempty'] = 'Одна або більше ваших сірників порожні';
 $labels['invalidcolor'] = 'Неправильний колір';
-?>
+$labels['mh_contains_example'] = 'Рахунок';
+$labels['mh_match_type'] = 'Тип збігу';
+$labels['mh_contains'] = 'містить';
+$labels['mh_address'] = 'адреса електронної пошти дорівнює';
+$labels['mh_domain'] = 'домен дорівнює';
+$labels['invalidmatch'] = 'Введіть дійсну адресу електронної пошти або домен.';
+$labels['mh_up'] = 'Перемістити вгору';
+$labels['mh_down'] = 'Перемістити вниз';
+$labels['mh_priority'] = 'Правила перевіряються згори вниз. Перше відповідне правило визначає колір.';
+$labels['mh_edge'] = 'Показувати виділення як кольорову ліву межу';

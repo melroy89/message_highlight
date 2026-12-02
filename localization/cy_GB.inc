@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Ydych chi wir eisiau dileu\'r rheol hon?';
 $labels['headererror'] = 'Gwall yn y rheol neges';
 $labels['inputempty'] = 'Mae un neu fwy o\'ch gemau yn wag';
 $labels['invalidcolor'] = 'Lliw annilys';
-?>
+$labels['mh_contains_example'] = 'Anfoneb';
+$labels['mh_match_type'] = 'Math o gyfatebiad';
+$labels['mh_contains'] = 'yn cynnwys';
+$labels['mh_address'] = 'y cyfeiriad e-bost yw';
+$labels['mh_domain'] = 'y parth yw';
+$labels['invalidmatch'] = 'Rhowch gyfeiriad e-bost neu barth dilys.';
+$labels['mh_up'] = 'Symud i fyny';
+$labels['mh_down'] = 'Symud i lawr';
+$labels['mh_priority'] = 'Caiff rheolau eu gwirio o\'r brig i\'r gwaelod. Y rheol gyntaf sy\'n cyfateb sy\'n pennu\'r lliw.';
+$labels['mh_edge'] = 'Dangos amlygiadau fel ymyl chwith lliw';

@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Ali res želite izbrisati to pravilo?';
 $labels['headererror'] = 'Napaka v pravilu sporočila';
 $labels['inputempty'] = 'Ena ali več vaših zadetkov je praznih';
 $labels['invalidcolor'] = 'Neveljavna barva';
-?>
+$labels['mh_contains_example'] = 'Račun';
+$labels['mh_match_type'] = 'Vrsta ujemanja';
+$labels['mh_contains'] = 'vsebuje';
+$labels['mh_address'] = 'e-poštni naslov je';
+$labels['mh_domain'] = 'domena je';
+$labels['invalidmatch'] = 'Vnesite veljaven e-poštni naslov ali domeno.';
+$labels['mh_up'] = 'Premakni gor';
+$labels['mh_down'] = 'Premakni dol';
+$labels['mh_priority'] = 'Pravila se preverjajo od zgoraj navzdol. Prvo ujemajoče se pravilo določi barvo.';
+$labels['mh_edge'] = 'Prikaži poudarke kot obarvan levi rob';

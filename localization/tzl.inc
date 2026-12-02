@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: tzl
- * Language: Talossan
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'Penetrontas dels mensatxen';
+$labels['mh_matches'] = 'corespúnsa à';
+$labels['mh_color'] = 'Colour';
+$labels['mh_delete'] = 'Zeletar';
+$labels['mh_delete_description'] = 'Zeletar acest regleu';
+$labels['mh_add'] = 'Axhuntar un regleu';
+$labels['mh_add_description'] = 'Axhuntar un regleu sub acest';
+$labels['deleteconfirm'] = 'Desirás-tu realmint zeletar acest regleu?';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'Ärör in el regleu dels mensatxen';
+$labels['inputempty'] = 'Viens eda pü creteriuns da corespunsençù sint devoids';
+$labels['invalidcolor'] = 'Colour non valáivel';
 
-?>
+$labels['mh_contains_example'] = 'Invice';
+$labels['mh_match_type'] = 'Sortă da corespunsençù';
+$labels['mh_contains'] = 'cuntir';
+$labels['mh_address'] = 'adreçéu del telepost es';
+$labels['mh_domain'] = 'num bain es';
+$labels['invalidmatch'] = 'Entrar un adreçéu del telepost eda un num bain valáivel.';
+$labels['mh_up'] = 'Movar upp';
+$labels['mh_down'] = 'Movar under';
+$labels['mh_priority'] = 'Els regleux sint controlats da top à fund. El prüm regleu corespunsent seta el colour.';
+$labels['mh_edge'] = 'Mostrar las penetrontas come un bord colorat àl sinistrà';

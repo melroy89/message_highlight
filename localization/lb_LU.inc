@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Wëllt Dir dës Regel wierklech läschen?';
 $labels['headererror'] = 'Feeler an der Noriicht-Regel';
 $labels['inputempty'] = 'Ee oder méi vun äre Matcher sinn eidel.';
 $labels['invalidcolor'] = 'Onvalidé Faarf';
-?>
+$labels['mh_contains_example'] = 'Rechnung';
+$labels['mh_match_type'] = 'Typ vun Iwwereneestëmmung';
+$labels['mh_contains'] = 'enthält';
+$labels['mh_address'] = 'd\'E-Mail-Adress ass';
+$labels['mh_domain'] = 'd\'Domain ass';
+$labels['invalidmatch'] = 'Gitt eng gülteg E-Mail-Adress oder Domain an.';
+$labels['mh_up'] = 'No uewe réckelen';
+$labels['mh_down'] = 'No ënne réckelen';
+$labels['mh_priority'] = 'D\'Reegele gi vun uewe no ënne gepréift. Déi éischt passend Reegel bestëmmt d\'Faarf.';
+$labels['mh_edge'] = 'Ervirhiewungen als faarwege lénkse Rand weisen';

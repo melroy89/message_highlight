@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: ti
- * Language: Tigrinya (ትግርኛ)
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'ምድማቕ መልእኽትታት';
+$labels['mh_matches'] = 'ይሰማማዕ';
+$labels['mh_color'] = 'ሕብሪ';
+$labels['mh_delete'] = 'ደምስስ';
+$labels['mh_delete_description'] = 'ነዚ ሕጊ ደምስስ';
+$labels['mh_add'] = 'ሕጊ ወስኽ';
+$labels['mh_add_description'] = 'ኣብ ትሕቲ እዚ ሕጊ ካልእ ሕጊ ወስኽ';
+$labels['deleteconfirm'] = 'ነዚ ሕጊ ብርግጽ ክትደምስሶ ትደሊ ዲኻ?';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'ኣብ ሕጊ መልእኽቲ ጌጋ ኣሎ';
+$labels['inputempty'] = 'ሓደ ወይ ልዕሊኡ መዐቀኒታት ምስምማዕ ባዶ እዮም';
+$labels['invalidcolor'] = 'ዘይቅኑዕ ሕብሪ';
 
-?>
+$labels['mh_contains_example'] = 'መኽፈሊ ሰነድ';
+$labels['mh_match_type'] = 'ዓይነት ምስምማዕ';
+$labels['mh_contains'] = 'ዝሓዘ';
+$labels['mh_address'] = 'ኣድራሻ ኢመይል እዚ እዩ';
+$labels['mh_domain'] = 'ዶመይን እዚ እዩ';
+$labels['invalidmatch'] = 'ቅኑዕ ኣድራሻ ኢመይል ወይ ዶመይን ኣእቱ።';
+$labels['mh_up'] = 'ንላዕሊ ኣንቀሳቕስ';
+$labels['mh_down'] = 'ንታሕቲ ኣንቀሳቕስ';
+$labels['mh_priority'] = 'ሕግታት ካብ ላዕሊ ንታሕቲ ይምርመሩ። እቲ ቀዳማይ ዝሰማማዕ ሕጊ ሕብሪ ይውስን።';
+$labels['mh_edge'] = 'ምድማቕ ከም ሕብራዊ ጸጋማይ ወሰን ኣርኢ';

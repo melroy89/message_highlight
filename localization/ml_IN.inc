@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'നിങ്ങൾ ഈ നിയമം ശരിക�
 $labels['headererror'] = 'സന്ദേശ നിയമത്തിലെ പിശക്';
 $labels['inputempty'] = 'നിങ്ങളുടെ ഒന്നോ അതിലധികമോ മാച്ചുകൾ ഒഴിഞ്ഞതാണ്';
 $labels['invalidcolor'] = 'അസാധുവായ നിറം';
-?>
+$labels['mh_contains_example'] = 'ഇൻവോയ്സ്';
+$labels['mh_match_type'] = 'പൊരുത്തത്തിന്റെ തരം';
+$labels['mh_contains'] = 'അടങ്ങുന്നു';
+$labels['mh_address'] = 'ഇമെയിൽ വിലാസം ഇതാണ്';
+$labels['mh_domain'] = 'ഡൊമെയ്ൻ ഇതാണ്';
+$labels['invalidmatch'] = 'സാധുവായ ഇമെയിൽ വിലാസമോ ഡൊമെയ്‌നോ നൽകുക.';
+$labels['mh_up'] = 'മുകളിലേക്ക് നീക്കുക';
+$labels['mh_down'] = 'താഴേക്ക് നീക്കുക';
+$labels['mh_priority'] = 'നിയമങ്ങൾ മുകളിൽ നിന്ന് താഴേക്ക് പരിശോധിക്കുന്നു. ആദ്യം പൊരുത്തപ്പെടുന്ന നിയമം നിറം നിർണ്ണയിക്കുന്നു.';
+$labels['mh_edge'] = 'ഹൈലൈറ്റുകൾ നിറമുള്ള ഇടത് അരികായി കാണിക്കുക';

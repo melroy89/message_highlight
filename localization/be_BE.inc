@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Вы сапраўды хочаце выдаліць 
 $labels['headererror'] = 'Памылка ў правіле паведамленняў';
 $labels['inputempty'] = 'Адзін ці некалькі вашых матчаў пустыя';
 $labels['invalidcolor'] = 'Няправільны колер';
-?>
+$labels['mh_contains_example'] = 'Рахунак';
+$labels['mh_match_type'] = 'Тып супадзення';
+$labels['mh_contains'] = 'змяшчае';
+$labels['mh_address'] = 'адрас электроннай пошты роўны';
+$labels['mh_domain'] = 'дамен роўны';
+$labels['invalidmatch'] = 'Увядзіце сапраўдны адрас электроннай пошты або дамен.';
+$labels['mh_up'] = 'Перамясціць вышэй';
+$labels['mh_down'] = 'Перамясціць ніжэй';
+$labels['mh_priority'] = 'Правілы правяраюцца зверху ўніз. Першае адпаведнае правіла вызначае колер.';
+$labels['mh_edge'] = 'Паказваць вылучэнне як каляровы левы край';

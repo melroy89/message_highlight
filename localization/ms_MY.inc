@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Adakah anda benar-benar mahu memadam peraturan ini?'
 $labels['headererror'] = 'Ralat dalam peraturan mesej';
 $labels['inputempty'] = 'Satu atau lebih padanan anda kosong';
 $labels['invalidcolor'] = 'Warna tidak sah';
-?>
+$labels['mh_contains_example'] = 'Invois';
+$labels['mh_match_type'] = 'Jenis padanan';
+$labels['mh_contains'] = 'mengandungi';
+$labels['mh_address'] = 'alamat e-mel ialah';
+$labels['mh_domain'] = 'domain ialah';
+$labels['invalidmatch'] = 'Masukkan alamat e-mel atau domain yang sah.';
+$labels['mh_up'] = 'Alih ke atas';
+$labels['mh_down'] = 'Alih ke bawah';
+$labels['mh_priority'] = 'Peraturan disemak dari atas ke bawah. Peraturan pertama yang sepadan menentukan warna.';
+$labels['mh_edge'] = 'Paparkan sorotan sebagai sempadan kiri berwarna';

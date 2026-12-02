@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Pretende mesmo eliminar esta regra?';
 $labels['headererror'] = 'Erro na regra de mensagem';
 $labels['inputempty'] = 'Uma ou mais das suas correspondências estão vazias';
 $labels['invalidcolor'] = 'Cor inválida';
-?>
+$labels['mh_contains_example'] = 'Fatura';
+$labels['mh_match_type'] = 'Tipo de correspondência';
+$labels['mh_contains'] = 'contém';
+$labels['mh_address'] = 'o endereço de correio é';
+$labels['mh_domain'] = 'o domínio é';
+$labels['invalidmatch'] = 'Introduza um endereço de correio eletrónico ou um domínio válido.';
+$labels['mh_up'] = 'Mover para cima';
+$labels['mh_down'] = 'Mover para baixo';
+$labels['mh_priority'] = 'As regras são verificadas de cima para baixo. A primeira regra correspondente define a cor.';
+$labels['mh_edge'] = 'Mostrar os destaques como uma margem esquerda colorida';

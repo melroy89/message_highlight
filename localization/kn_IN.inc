@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: kn_IN
- * Language: Konkani (कोंकणी)
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'ಸಂದೇಶಗಳನ್ನು ಹೈಲೈಟ್ ಮಾಡಿ';
+$labels['mh_matches'] = 'ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ';
+$labels['mh_color'] = 'ಬಣ್ಣ';
+$labels['mh_delete'] = 'ಅಳಿಸಿ';
+$labels['mh_delete_description'] = 'ಈ ನಿಯಮವನ್ನು ಅಳಿಸಿ';
+$labels['mh_add'] = 'ನಿಯಮ ಸೇರಿಸಿ';
+$labels['mh_add_description'] = 'ಈ ನಿಯಮದ ಕೆಳಗೆ ಇನ್ನೊಂದು ನಿಯಮ ಸೇರಿಸಿ';
+$labels['deleteconfirm'] = 'ಈ ನಿಯಮವನ್ನು ಅಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'ಸಂದೇಶ ನಿಯಮದಲ್ಲಿ ದೋಷ';
+$labels['inputempty'] = 'ಒಂದು ಅಥವಾ ಹೆಚ್ಚು ಹೊಂದಾಣಿಕೆ ಮಾನದಂಡಗಳು ಖಾಲಿಯಾಗಿವೆ';
+$labels['invalidcolor'] = 'ಅಮಾನ್ಯ ಬಣ್ಣ';
 
-?>
+$labels['mh_contains_example'] = 'ಸರಕುಪಟ್ಟಿ';
+$labels['mh_match_type'] = 'ಹೊಂದಾಣಿಕೆಯ ವಿಧ';
+$labels['mh_contains'] = 'ಹೊಂದಿದೆ';
+$labels['mh_address'] = 'ಇಮೇಲ್ ವಿಳಾಸವು';
+$labels['mh_domain'] = 'ಡೊಮೇನ್ ಇದು';
+$labels['invalidmatch'] = 'ಮಾನ್ಯವಾದ ಇಮೇಲ್ ವಿಳಾಸ ಅಥವಾ ಡೊಮೇನ್ ನಮೂದಿಸಿ.';
+$labels['mh_up'] = 'ಮೇಲಕ್ಕೆ ಸರಿಸಿ';
+$labels['mh_down'] = 'ಕೆಳಕ್ಕೆ ಸರಿಸಿ';
+$labels['mh_priority'] = 'ನಿಯಮಗಳನ್ನು ಮೇಲಿನಿಂದ ಕೆಳಕ್ಕೆ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ. ಮೊದಲು ಹೊಂದುವ ನಿಯಮವು ಬಣ್ಣವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.';
+$labels['mh_edge'] = 'ಹೈಲೈಟ್‌ಗಳನ್ನು ಬಣ್ಣದ ಎಡ ಅಂಚಿನಂತೆ ತೋರಿಸಿ';

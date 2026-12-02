@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Bu kuralı gerçekten silmek istiyor musunuz?';
 $labels['headererror'] = 'Mesaj kuralında hata';
 $labels['inputempty'] = 'Eşleşmelerinizden biri veya daha fazlası boş';
 $labels['invalidcolor'] = 'Geçersiz renk';
-?>
+$labels['mh_contains_example'] = 'Fatura';
+$labels['mh_match_type'] = 'Eşleşme türü';
+$labels['mh_contains'] = 'içerir';
+$labels['mh_address'] = 'e-posta adresi şudur';
+$labels['mh_domain'] = 'alan adı şudur';
+$labels['invalidmatch'] = 'Geçerli bir e-posta adresi veya alan adı girin.';
+$labels['mh_up'] = 'Yukarı taşı';
+$labels['mh_down'] = 'Aşağı taşı';
+$labels['mh_priority'] = 'Kurallar yukarıdan aşağıya kontrol edilir. İlk eşleşen kural rengi belirler.';
+$labels['mh_edge'] = 'Vurguları renkli bir sol kenarlık olarak göster';

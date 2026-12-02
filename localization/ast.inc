@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'বাৰ্তাৰ মুখ্য অংশ';
-$labels['mh_matches'] = 'মেল খোৱা';
-$labels['mh_color'] = 'ৰং';
-$labels['mh_delete'] = 'মচি পেলাওক';
-$labels['mh_delete_description'] = 'এই শাৰীটো মচি পেলাওক';
-$labels['mh_add'] = 'শাৰী যোগ কৰক';
-$labels['mh_add_description'] = 'এই শাৰীৰ তলত এটা অতিৰিক্ত শাৰী যোগ কৰক।';
-$labels['deleteconfirm'] = 'আপুনি সঁচাকৈ এই নিয়মটো মচিব বিচাৰে নেকি?';
-$labels['headererror'] = 'বাৰ্তাৰ নিয়মত ত্ৰুটি';
-$labels['inputempty'] = 'আপোনাৰ এটা বা ততোধিক মেচ খালী আছে।';
-$labels['invalidcolor'] = 'অসিদ্ধ ৰং';
-?>
+$labels['mh_title'] = 'Resaltáu de mensaxes';
+$labels['mh_matches'] = 'coincide con';
+$labels['mh_color'] = 'Color';
+$labels['mh_delete'] = 'Desaniciar';
+$labels['mh_delete_description'] = 'Desaniciar esta regla';
+$labels['mh_add'] = 'Amestar regla';
+$labels['mh_add_description'] = 'Amestar una regla debaxo d\'esta';
+$labels['deleteconfirm'] = '¿Quies desaniciar esta regla?';
+$labels['headererror'] = 'Error na regla de mensaxes';
+$labels['inputempty'] = 'Unu o más criterios de coincidencia tán baleros';
+$labels['invalidcolor'] = 'Color non válidu';
+$labels['mh_contains_example'] = 'Factura';
+$labels['mh_match_type'] = 'Tipu de coincidencia';
+$labels['mh_contains'] = 'contién';
+$labels['mh_address'] = 'la direición de corréu ye';
+$labels['mh_domain'] = 'el dominiu ye';
+$labels['invalidmatch'] = 'Introduz una direición de corréu o un dominiu válidu.';
+$labels['mh_up'] = 'Mover p\'arriba';
+$labels['mh_down'] = 'Mover p\'abaxo';
+$labels['mh_priority'] = 'Les regles compruébense d\'arriba abaxo. La primer regla que coincide determina\'l color.';
+$labels['mh_edge'] = 'Amosar el resaltáu como un borde esquierdu de color';

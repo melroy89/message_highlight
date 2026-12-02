@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'Mensaje destacado';
+$labels['mh_title'] = 'Resaltado de mensajes';
 $labels['mh_matches'] = 'coincide con';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'borrar';
-$labels['mh_delete_description'] = 'Suprima esta línea';
-$labels['mh_add'] = 'añadir línea';
-$labels['mh_add_description'] = 'Añadir una fila adicional debajo de esta fila';
-$labels['deleteconfirm'] = '¿De verdad quieres eliminar esta norma?';
+$labels['mh_color'] = 'Color';
+$labels['mh_delete'] = 'Eliminar';
+$labels['mh_delete_description'] = 'Eliminar esta regla';
+$labels['mh_add'] = 'Agregar regla';
+$labels['mh_add_description'] = 'Agregar una regla debajo de esta';
+$labels['deleteconfirm'] = '¿Quieres eliminar esta regla?';
 $labels['headererror'] = 'Error en la regla de mensajes';
-$labels['inputempty'] = 'Una o más de tus coincidencias están vacías';
+$labels['inputempty'] = 'Uno o más criterios de coincidencia están vacíos';
 $labels['invalidcolor'] = 'Color no válido';
-?>
+$labels['mh_contains_example'] = 'Factura';
+$labels['mh_match_type'] = 'Tipo de coincidencia';
+$labels['mh_contains'] = 'contiene';
+$labels['mh_address'] = 'la dirección de correo es';
+$labels['mh_domain'] = 'el dominio es';
+$labels['invalidmatch'] = 'Ingresa una dirección de correo o un dominio válido.';
+$labels['mh_up'] = 'Mover hacia arriba';
+$labels['mh_down'] = 'Mover hacia abajo';
+$labels['mh_priority'] = 'Las reglas se revisan de arriba hacia abajo. La primera que coincide determina el color.';
+$labels['mh_edge'] = 'Mostrar el resaltado como un borde izquierdo de color';

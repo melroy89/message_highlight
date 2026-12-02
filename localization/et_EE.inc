@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Kas te tõesti soovite selle reegli kustutada?';
 $labels['headererror'] = 'Viga sõnumi reeglis';
 $labels['inputempty'] = 'Üks või mitu teie mängu on tühi';
 $labels['invalidcolor'] = 'Vale värv';
-?>
+$labels['mh_contains_example'] = 'Arve';
+$labels['mh_match_type'] = 'Vaste tüüp';
+$labels['mh_contains'] = 'sisaldab';
+$labels['mh_address'] = 'e-posti aadress on';
+$labels['mh_domain'] = 'domeen on';
+$labels['invalidmatch'] = 'Sisestage kehtiv e-posti aadress või domeen.';
+$labels['mh_up'] = 'Liiguta üles';
+$labels['mh_down'] = 'Liiguta alla';
+$labels['mh_priority'] = 'Reegleid kontrollitakse ülalt alla. Värvi määrab esimene sobiv reegel.';
+$labels['mh_edge'] = 'Kuva esiletõstmine värvilise vasaku servana';

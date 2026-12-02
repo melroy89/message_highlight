@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'Højdepunkter i budskabet';
-$labels['mh_matches'] = 'tændstikker';
-$labels['mh_color'] = 'farve';
-$labels['mh_delete'] = 'slette';
-$labels['mh_delete_description'] = 'Slet denne linje';
-$labels['mh_add'] = 'tilføj række';
-$labels['mh_add_description'] = 'Tilføj en ekstra række under denne række';
+$labels['mh_title'] = 'Fremhævning af beskeder';
+$labels['mh_matches'] = 'matcher';
+$labels['mh_color'] = 'Farve';
+$labels['mh_delete'] = 'Slet';
+$labels['mh_delete_description'] = 'Slet denne regel';
+$labels['mh_add'] = 'Tilføj regel';
+$labels['mh_add_description'] = 'Tilføj en regel under denne';
 $labels['deleteconfirm'] = 'Vil du virkelig slette denne regel?';
-$labels['headererror'] = 'Fejl i meddelelsesregel';
-$labels['inputempty'] = 'Et eller flere af dine matches er tomme';
+$labels['headererror'] = 'Fejl i beskedregel';
+$labels['inputempty'] = 'Et eller flere matchkriterier er tomme';
 $labels['invalidcolor'] = 'Ugyldig farve';
-?>
+$labels['mh_contains_example'] = 'Faktura';
+$labels['mh_match_type'] = 'Matchtype';
+$labels['mh_contains'] = 'indeholder';
+$labels['mh_address'] = 'e-mailadressen er';
+$labels['mh_domain'] = 'domænet er';
+$labels['invalidmatch'] = 'Indtast en gyldig e-mailadresse eller et gyldigt domæne.';
+$labels['mh_up'] = 'Flyt op';
+$labels['mh_down'] = 'Flyt ned';
+$labels['mh_priority'] = 'Regler kontrolleres fra top til bund. Den første regel, der matcher, bestemmer farven.';
+$labels['mh_edge'] = 'Vis fremhævninger som en farvet venstre kant';

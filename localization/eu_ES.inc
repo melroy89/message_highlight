@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Benetan arau hau ezabatu nahi duzu?';
 $labels['headererror'] = 'Mezu-arauaren akatsa';
 $labels['inputempty'] = 'Zure bat edo gehiago hutsik daude.';
 $labels['invalidcolor'] = 'Kolore baliogabea';
-?>
+$labels['mh_contains_example'] = 'Faktura';
+$labels['mh_match_type'] = 'Bat-etortze mota';
+$labels['mh_contains'] = 'hau dauka';
+$labels['mh_address'] = 'helbide elektronikoa hau da';
+$labels['mh_domain'] = 'domeinua hau da';
+$labels['invalidmatch'] = 'Sartu baliozko helbide elektroniko edo domeinu bat.';
+$labels['mh_up'] = 'Mugitu gora';
+$labels['mh_down'] = 'Mugitu behera';
+$labels['mh_priority'] = 'Arauak goitik behera egiaztatzen dira. Bat datorren lehen arauak kolorea ezartzen du.';
+$labels['mh_edge'] = 'Erakutsi nabarmentzea koloretako ezkerreko ertz gisa';

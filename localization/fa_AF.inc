@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'آیا واقعاً می‌خواهید این قا�
 $labels['headererror'] = 'خطا در قاعده پیام';
 $labels['inputempty'] = 'یکی یا چند تا از جفت‌های شما خالی هستند';
 $labels['invalidcolor'] = 'رنگ نامعتبر';
-?>
+$labels['mh_contains_example'] = 'صورت‌حساب';
+$labels['mh_match_type'] = 'نوع مطابقت';
+$labels['mh_contains'] = 'شامل است';
+$labels['mh_address'] = 'نشانی ایمیل برابر است با';
+$labels['mh_domain'] = 'دامنه برابر است با';
+$labels['invalidmatch'] = 'یک نشانی ایمیل یا دامنهٔ معتبر وارد کنید.';
+$labels['mh_up'] = 'انتقال به بالا';
+$labels['mh_down'] = 'انتقال به پایین';
+$labels['mh_priority'] = 'قواعد از بالا به پایین بررسی می‌شوند. نخستین قاعدهٔ مطابق، رنگ را تعیین می‌کند.';
+$labels['mh_edge'] = 'نمایش برجسته‌سازی به‌صورت حاشیهٔ رنگی در سمت چپ';

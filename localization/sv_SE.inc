@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'Sammanfattning av meddelandet';
-$labels['mh_matches'] = 'tändstickor';
-$labels['mh_color'] = 'färg';
-$labels['mh_delete'] = 'radera';
-$labels['mh_delete_description'] = 'Ta bort denna rad';
-$labels['mh_add'] = 'lägg till rad';
-$labels['mh_add_description'] = 'Lägg till en extra rad under denna rad';
+$labels['mh_title'] = 'Färgmarkering av meddelanden';
+$labels['mh_matches'] = 'matchar';
+$labels['mh_color'] = 'Färg';
+$labels['mh_delete'] = 'Ta bort';
+$labels['mh_delete_description'] = 'Ta bort den här regeln';
+$labels['mh_add'] = 'Lägg till regel';
+$labels['mh_add_description'] = 'Lägg till en regel under denna';
 $labels['deleteconfirm'] = 'Vill du verkligen ta bort den här regeln?';
 $labels['headererror'] = 'Fel i meddelanderegeln';
-$labels['inputempty'] = 'En eller flera av dina matchningar är tomma';
+$labels['inputempty'] = 'Ett eller flera matchningsvillkor är tomma';
 $labels['invalidcolor'] = 'Ogiltig färg';
-?>
+$labels['mh_contains_example'] = 'Faktura';
+$labels['mh_match_type'] = 'Matchningstyp';
+$labels['mh_contains'] = 'innehåller';
+$labels['mh_address'] = 'e-postadressen är';
+$labels['mh_domain'] = 'domänen är';
+$labels['invalidmatch'] = 'Ange en giltig e-postadress eller domän.';
+$labels['mh_up'] = 'Flytta upp';
+$labels['mh_down'] = 'Flytta ned';
+$labels['mh_priority'] = 'Regler kontrolleras uppifrån och ned. Den första matchande regeln bestämmer färgen.';
+$labels['mh_edge'] = 'Visa markeringar som en färgad vänsterkant';

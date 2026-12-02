@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'तुम्हाला खरोखर हा न�
 $labels['headererror'] = 'संदेश नियमात त्रुटी';
 $labels['inputempty'] = 'तुमच्या एक किंवा अधिक जुळणाऱ्या वस्तू रिकाम्या आहेत';
 $labels['invalidcolor'] = 'अमान्य रंग';
-?>
+$labels['mh_contains_example'] = 'चलन';
+$labels['mh_match_type'] = 'जुळणीचा प्रकार';
+$labels['mh_contains'] = 'समाविष्ट आहे';
+$labels['mh_address'] = 'ईमेल पत्ता हा आहे';
+$labels['mh_domain'] = 'डोमेन हे आहे';
+$labels['invalidmatch'] = 'वैध ईमेल पत्ता किंवा डोमेन प्रविष्ट करा.';
+$labels['mh_up'] = 'वर हलवा';
+$labels['mh_down'] = 'खाली हलवा';
+$labels['mh_priority'] = 'नियम वरून खाली तपासले जातात. जुळणारा पहिला नियम रंग ठरवतो.';
+$labels['mh_edge'] = 'ठळक चिन्हांकन डावीकडील रंगीत कड म्हणून दाखवा';

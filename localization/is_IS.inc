@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Viltu virkilega eyða þessari reglu?';
 $labels['headererror'] = 'Villa í skilaboðareglunni';
 $labels['inputempty'] = 'Einn eða fleiri samsvarar þínum eru tómir';
 $labels['invalidcolor'] = 'Ógildur litur';
-?>
+$labels['mh_contains_example'] = 'Reikningur';
+$labels['mh_match_type'] = 'Tegund samsvörunar';
+$labels['mh_contains'] = 'inniheldur';
+$labels['mh_address'] = 'netfang er';
+$labels['mh_domain'] = 'lén er';
+$labels['invalidmatch'] = 'Sláðu inn gilt netfang eða lén.';
+$labels['mh_up'] = 'Færa upp';
+$labels['mh_down'] = 'Færa niður';
+$labels['mh_priority'] = 'Reglur eru athugaðar ofan frá og niður. Fyrsta reglan sem passar ræður litnum.';
+$labels['mh_edge'] = 'Sýna auðkenningu sem litaðan vinstri jaðar';

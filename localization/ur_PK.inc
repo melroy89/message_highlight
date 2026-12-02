@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'کیا آپ واقعی اس قاعدے کو حذف �
 $labels['headererror'] = 'پیغام کے قاعدے میں خرابی';
 $labels['inputempty'] = 'آپ کے ایک یا زیادہ میچ خالی ہیں۔';
 $labels['invalidcolor'] = 'غلط رنگ';
-?>
+$labels['mh_contains_example'] = 'رسید';
+$labels['mh_match_type'] = 'مطابقت کی قسم';
+$labels['mh_contains'] = 'شامل ہے';
+$labels['mh_address'] = 'ای میل پتہ ہے';
+$labels['mh_domain'] = 'ڈومین ہے';
+$labels['invalidmatch'] = 'درست ای میل پتہ یا ڈومین درج کریں۔';
+$labels['mh_up'] = 'اوپر منتقل کریں';
+$labels['mh_down'] = 'نیچے منتقل کریں';
+$labels['mh_priority'] = 'قواعد اوپر سے نیچے جانچے جاتے ہیں۔ پہلا مماثل قاعدہ رنگ طے کرتا ہے۔';
+$labels['mh_edge'] = 'نمایاں کرنے کو بائیں جانب رنگین کنارے کی صورت میں دکھائیں';

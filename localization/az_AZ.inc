@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Həqiqətən bu qaydanı silmək istəyirsinizmi?';
 $labels['headererror'] = 'Mesaj qaydasında səhv';
 $labels['inputempty'] = 'Sizin bir və ya bir neçə uyğunluğunuz boşdur';
 $labels['invalidcolor'] = 'Etibarsız rəng';
-?>
+$labels['mh_contains_example'] = 'Faktura';
+$labels['mh_match_type'] = 'Uyğunluq növü';
+$labels['mh_contains'] = 'ehtiva edir';
+$labels['mh_address'] = 'e-poçt ünvanı budur';
+$labels['mh_domain'] = 'domen budur';
+$labels['invalidmatch'] = 'Düzgün e-poçt ünvanı və ya domen daxil edin.';
+$labels['mh_up'] = 'Yuxarı köçür';
+$labels['mh_down'] = 'Aşağı köçür';
+$labels['mh_priority'] = 'Qaydalar yuxarıdan aşağıya yoxlanılır. İlk uyğun gələn qayda rəngi müəyyən edir.';
+$labels['mh_edge'] = 'Vurğulamaları solda rəngli kənar kimi göstər';

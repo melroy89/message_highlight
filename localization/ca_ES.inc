@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Realment vols eliminar aquesta regla?';
 $labels['headererror'] = 'Error a la regla de missatges';
 $labels['inputempty'] = 'Un o més dels teus encaixos estan buits';
 $labels['invalidcolor'] = 'Color invàlid';
-?>
+$labels['mh_contains_example'] = 'Factura';
+$labels['mh_match_type'] = 'Tipus de coincidència';
+$labels['mh_contains'] = 'conté';
+$labels['mh_address'] = 'l\'adreça de correu és';
+$labels['mh_domain'] = 'el domini és';
+$labels['invalidmatch'] = 'Introduïu una adreça de correu o un domini vàlid.';
+$labels['mh_up'] = 'Mou amunt';
+$labels['mh_down'] = 'Mou avall';
+$labels['mh_priority'] = 'Les regles es comproven de dalt a baix. La primera regla que coincideix determina el color.';
+$labels['mh_edge'] = 'Mostra el ressaltat com una vora esquerra de color';

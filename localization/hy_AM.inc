@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Դուք իսկապես ուզում եք ջնջել
 $labels['headererror'] = 'Սխալ հաղորդագրության կանոնում';
 $labels['inputempty'] = 'Ձեր մեկ կամ մի քանի համընկնումներ դատարկ են';
 $labels['invalidcolor'] = 'Անվավեր գույն';
-?>
+$labels['mh_contains_example'] = 'Հաշիվ';
+$labels['mh_match_type'] = 'Համընկնման տեսակ';
+$labels['mh_contains'] = 'պարունակում է';
+$labels['mh_address'] = 'էլփոստի հասցեն է';
+$labels['mh_domain'] = 'տիրույթն է';
+$labels['invalidmatch'] = 'Մուտքագրեք վավեր էլփոստի հասցե կամ տիրույթ։';
+$labels['mh_up'] = 'Տեղափոխել վերև';
+$labels['mh_down'] = 'Տեղափոխել ներքև';
+$labels['mh_priority'] = 'Կանոնները ստուգվում են վերևից ներքև։ Առաջին համընկնող կանոնը որոշում է գույնը։';
+$labels['mh_edge'] = 'Ցուցադրել ընդգծումը որպես գունավոր ձախ եզր';

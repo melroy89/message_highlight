@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Chiar doriți să ștergeți această regulă?';
 $labels['headererror'] = 'Eroare în regula mesajului';
 $labels['inputempty'] = 'Una sau mai multe dintre potrivirile dvs. sunt goale';
 $labels['invalidcolor'] = 'Culoare invalidă';
-?>
+$labels['mh_contains_example'] = 'Factură';
+$labels['mh_match_type'] = 'Tip de potrivire';
+$labels['mh_contains'] = 'conține';
+$labels['mh_address'] = 'adresa de e-mail este';
+$labels['mh_domain'] = 'domeniul este';
+$labels['invalidmatch'] = 'Introduceți o adresă de e-mail sau un domeniu valid.';
+$labels['mh_up'] = 'Mută în sus';
+$labels['mh_down'] = 'Mută în jos';
+$labels['mh_priority'] = 'Regulile sunt verificate de sus în jos. Prima regulă care se potrivește stabilește culoarea.';
+$labels['mh_edge'] = 'Afișează evidențierea ca o margine stângă colorată';

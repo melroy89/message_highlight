@@ -1,32 +1,25 @@
 <?php
-/**
- * Localization stub
- * Locale: ug
- * Language: Uyghur (ئۇيغۇر)
- * Encoding: UTF-8
- *
- * This file is intentionally empty of label keys.
- * Copy keys from en_US.inc when available and translate only the values.
- *
- * Guidelines:
- *  - Keep keys IDENTICAL to en_US.inc.
- *  - Preserve placeholders like %s, %d, and {braced} variables.
- *  - Preserve HTML tags and entities.
- *  - Escape single quotes in values using \' if needed.
- */
-
-$labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
-$labels['mh_color'] = 'color';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Delete this line';
-$labels['mh_add'] = 'add row';
-$labels['mh_add_description'] = 'Add an extra row beneath this row';
-$labels['deleteconfirm'] = 'Do you really want to delete this rule?';
+$labels['mh_title'] = 'ئېلخەتلەرنى يورۇتۇش';
+$labels['mh_matches'] = 'ماس كېلىدۇ';
+$labels['mh_color'] = 'رەڭ';
+$labels['mh_delete'] = 'ئۆچۈرۈش';
+$labels['mh_delete_description'] = 'بۇ قائىدىنى ئۆچۈرۈش';
+$labels['mh_add'] = 'قائىدە قوشۇش';
+$labels['mh_add_description'] = 'بۇ قائىدىنىڭ ئاستىغا يېڭى قائىدە قوشۇش';
+$labels['deleteconfirm'] = 'بۇ قائىدىنى راستىنلا ئۆچۈرەمسىز؟';
 
 // these should never happen, but add anyways
-$labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
-$labels['invalidcolor'] = 'Invalid color';
+$labels['headererror'] = 'ئېلخەت قائىدىسىدە خاتالىق بار';
+$labels['inputempty'] = 'بىر ياكى بىر قانچە ماسلىشىش شەرتى بوش';
+$labels['invalidcolor'] = 'ئىناۋەتسىز رەڭ';
 
-?>
+$labels['mh_contains_example'] = 'تالون';
+$labels['mh_match_type'] = 'ماسلىشىش تۈرى';
+$labels['mh_contains'] = 'ئۆز ئىچىگە ئالىدۇ';
+$labels['mh_address'] = 'ئېلخەت ئادرېسى';
+$labels['mh_domain'] = 'تور نامى';
+$labels['invalidmatch'] = 'ئىناۋەتلىك ئېلخەت ئادرېسى ياكى تور نامىنى كىرگۈزۈڭ.';
+$labels['mh_up'] = 'يۇقىرىغا يۆتكەش';
+$labels['mh_down'] = 'تۆۋەنگە يۆتكەش';
+$labels['mh_priority'] = 'قائىدىلەر يۇقىرىدىن تۆۋەنگە تەكشۈرۈلىدۇ. تۇنجى ماس كەلگەن قائىدە رەڭنى بەلگىلەيدۇ.';
+$labels['mh_edge'] = 'يورۇتۇشنى سول تەرەپتىكى رەڭلىك گىرۋەك قىلىپ كۆرسىتىش';

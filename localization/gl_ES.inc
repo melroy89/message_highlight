@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = '¿Realmente queres eliminar esta regra?';
 $labels['headererror'] = 'Erro na regra de mensaxe';
 $labels['inputempty'] = 'Un ou máis dos teus partidos están baleiros';
 $labels['invalidcolor'] = 'Cor inválida';
-?>
+$labels['mh_contains_example'] = 'Factura';
+$labels['mh_match_type'] = 'Tipo de coincidencia';
+$labels['mh_contains'] = 'contén';
+$labels['mh_address'] = 'o enderezo de correo é';
+$labels['mh_domain'] = 'o dominio é';
+$labels['invalidmatch'] = 'Introduce un enderezo de correo ou un dominio válido.';
+$labels['mh_up'] = 'Mover arriba';
+$labels['mh_down'] = 'Mover abaixo';
+$labels['mh_priority'] = 'As regras compróbanse de arriba abaixo. A primeira regra que coincide determina a cor.';
+$labels['mh_edge'] = 'Amosar o resaltado como un bordo esquerdo de cor';

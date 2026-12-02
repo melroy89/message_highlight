@@ -1,14 +1,23 @@
 <?php
 $labels = array();
-$labels['mh_title'] = 'Κύρια σημεία του μηνύματος';
-$labels['mh_matches'] = 'αγώνες';
-$labels['mh_color'] = 'χρώμα';
-$labels['mh_delete'] = 'delete';
-$labels['mh_delete_description'] = 'Διαγράψτε αυτή τη γραμμή';
-$labels['mh_add'] = 'προσθήκη γραμμής';
-$labels['mh_add_description'] = 'Προσθέστε μια επιπλέον σειρά κάτω από αυτή τη σειρά';
-$labels['deleteconfirm'] = 'Θέλετε πραγματικά να διαγράψετε αυτόν τον κανόνα';
-$labels['headererror'] = 'Σφάλμα στον κανόνα μηνύματος';
-$labels['inputempty'] = 'Μία ή περισσότερες από τις αντιστοιχίες σας είναι κενές';
+$labels['mh_title'] = 'Επισήμανση μηνυμάτων';
+$labels['mh_matches'] = 'ταιριάζει με';
+$labels['mh_color'] = 'Χρώμα';
+$labels['mh_delete'] = 'Διαγραφή';
+$labels['mh_delete_description'] = 'Διαγραφή αυτού του κανόνα';
+$labels['mh_add'] = 'Προσθήκη κανόνα';
+$labels['mh_add_description'] = 'Προσθήκη κανόνα κάτω από αυτόν';
+$labels['deleteconfirm'] = 'Θέλετε πραγματικά να διαγράψετε αυτόν τον κανόνα;';
+$labels['headererror'] = 'Σφάλμα στον κανόνα μηνυμάτων';
+$labels['inputempty'] = 'Ένα ή περισσότερα κριτήρια αντιστοίχισης είναι κενά';
 $labels['invalidcolor'] = 'Μη έγκυρο χρώμα';
-?>
+$labels['mh_contains_example'] = 'Τιμολόγιο';
+$labels['mh_match_type'] = 'Τύπος αντιστοίχισης';
+$labels['mh_contains'] = 'περιέχει';
+$labels['mh_address'] = 'η διεύθυνση email είναι';
+$labels['mh_domain'] = 'ο τομέας είναι';
+$labels['invalidmatch'] = 'Εισαγάγετε μια έγκυρη διεύθυνση email ή έναν έγκυρο τομέα.';
+$labels['mh_up'] = 'Μετακίνηση πάνω';
+$labels['mh_down'] = 'Μετακίνηση κάτω';
+$labels['mh_priority'] = 'Οι κανόνες ελέγχονται από πάνω προς τα κάτω. Ο πρώτος κανόνας που ταιριάζει καθορίζει το χρώμα.';
+$labels['mh_edge'] = 'Εμφάνιση της επισήμανσης ως έγχρωμου αριστερού περιγράμματος';

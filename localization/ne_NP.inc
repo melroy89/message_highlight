@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'के तपाईं साँच्चै यो 
 $labels['headererror'] = 'सन्देश नियममा त्रुटि';
 $labels['inputempty'] = 'तपाईंका एक वा बढी मिलानहरू खाली छन्';
 $labels['invalidcolor'] = 'अमान्य रङ';
-?>
+$labels['mh_contains_example'] = 'बिजक';
+$labels['mh_match_type'] = 'मिलानको प्रकार';
+$labels['mh_contains'] = 'समावेश गर्छ';
+$labels['mh_address'] = 'इमेल ठेगाना हो';
+$labels['mh_domain'] = 'डोमेन हो';
+$labels['invalidmatch'] = 'मान्य इमेल ठेगाना वा डोमेन प्रविष्ट गर्नुहोस्।';
+$labels['mh_up'] = 'माथि सार्नुहोस्';
+$labels['mh_down'] = 'तल सार्नुहोस्';
+$labels['mh_priority'] = 'नियमहरू माथिबाट तल जाँचिन्छन्। पहिलो मिल्दो नियमले रङ निर्धारण गर्छ।';
+$labels['mh_edge'] = 'हाइलाइटहरू बायाँपट्टि रङ्गीन किनाराको रूपमा देखाउनुहोस्';

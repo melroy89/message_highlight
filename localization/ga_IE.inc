@@ -11,4 +11,13 @@ $labels['deleteconfirm'] = 'Ar mhaith leat an riail seo a scriosadh i ndáiríre
 $labels['headererror'] = 'Earráid sa riail teachtaireachta';
 $labels['inputempty'] = 'Tá ceann amháin nó níos mó de do mheaitseanna folamh';
 $labels['invalidcolor'] = 'Dath neamhbhailí';
-?>
+$labels['mh_contains_example'] = 'Sonrasc';
+$labels['mh_match_type'] = 'Cineál meaitseála';
+$labels['mh_contains'] = 'ina bhfuil';
+$labels['mh_address'] = 'is é an seoladh ríomhphoist';
+$labels['mh_domain'] = 'is é an fearann';
+$labels['invalidmatch'] = 'Cuir isteach seoladh ríomhphoist nó fearann bailí.';
+$labels['mh_up'] = 'Bog suas';
+$labels['mh_down'] = 'Bog síos';
+$labels['mh_priority'] = 'Seiceáiltear na rialacha ó bharr go bun. Socraíonn an chéad riail a mheaitseálann an dath.';
+$labels['mh_edge'] = 'Taispeáin aibhsiú mar imeall daite ar chlé';
