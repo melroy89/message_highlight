@@ -85,7 +85,7 @@ class message_highlight extends rcube_plugin
    */
   function mh_find_match($message) {
     foreach($this->prefs as $p) {
-      if(stristr(rcube_mime::decode_header($message->{$p['header']}), $p['input']) !== false) {
+      if(mb_stripos(rcube_mime::decode_header($message->{$p['header']}), $p['input'], 0, 'UTF-8') !== false) {
         return($p['color']);
       }
     }
@@ -177,30 +177,47 @@ class message_highlight extends rcube_plugin
   function mh_save($args) {
     if($args['section'] != 'mh_preferences') return;
 
-    $rcmail = rcmail::get_instance();
+    $headers = rcube_utils::get_input_value('_mh_header', rcube_utils::INPUT_POST, true);
+    $inputs = rcube_utils::get_input_value('_mh_input', rcube_utils::INPUT_POST, true);
+    $colors = rcube_utils::get_input_value('_mh_color', rcube_utils::INPUT_POST, true);
 
-    $header  = rcube_utils::get_input_value('_mh_header', rcube_utils::INPUT_POST) ?? [];
-    $input   = rcube_utils::get_input_value('_mh_input', rcube_utils::INPUT_POST);
-    $color   = rcube_utils::get_input_value('_mh_color', rcube_utils::INPUT_POST);
+    if ($headers === null && $inputs === null && $colors === null) {
+      $args['prefs']['message_highlight'] = [];
+      return $args;
+    }
 
+    if (!is_array($headers) || !is_array($inputs) || !is_array($colors)
+        || count($headers) !== count($inputs) || count($headers) !== count($colors)) {
+      return $this->save_error($args, 'headererror');
+    }
 
     $prefs = [];
-    for($i=0; $i < count($header); $i++) {
-      if(!in_array($header[$i], array('subject', 'from', 'to', 'cc'))) {
-        $rcmail->output->show_message('message_highlight.headererror', 'error');
-        return;
+    foreach ($headers as $key => $header) {
+      $input = $inputs[$key] ?? null;
+      $color = $colors[$key] ?? null;
+      if (!is_string($header) || !is_string($input) || !is_string($color)) {
+        return $this->save_error($args, 'headererror');
       }
-      if(!preg_match('/^#[0-9a-fA-F]{2,6}$/', $color[$i])) {
-        $rcmail->output->show_message('message_highlight.invalidcolor', 'error');
-        return;
-      }
-      if($input[$i] == '') {
+      if ($input === '') {
         continue;
       }
-      $prefs[] = array('header' => $header[$i], 'input' => $input[$i], 'color' => $color[$i]);
+      if (!in_array($header, ['subject', 'from', 'to', 'cc'], true)) {
+        return $this->save_error($args, 'headererror');
+      }
+      if (!preg_match('/^#(?:[0-9a-f]{3,4}|[0-9a-f]{6})$/iD', $color)) {
+        return $this->save_error($args, 'invalidcolor');
+      }
+      $prefs[] = array('header' => $header, 'input' => $input, 'color' => $color);
     }
 
     $args['prefs']['message_highlight'] = $prefs;
     return($args);
+  }
+
+  private function save_error($args, $label) {
+    $args['abort'] = true;
+    $args['result'] = false;
+    $args['message'] = 'message_highlight.' . $label;
+    return $args;
   }
 }

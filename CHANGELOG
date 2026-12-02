@@ -3,6 +3,8 @@ CHANGELOG message_highlight
 
 RELEASE 4.1.0
 
+- Preserve angle brackets in match text and match accented letters case-insensitively.
+- Reject incomplete rules and invalid hex colours without losing saved rules.
 - Fix saving preferences after deleting the last rule or leaving all match fields blank.
 - Fix rules for `0` missing a match at the end of a header.
 - Fix the colour picker image path for Roundcube 1.7.
