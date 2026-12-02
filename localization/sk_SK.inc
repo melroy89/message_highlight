@@ -10,7 +10,6 @@ $labels['mh_up'] = 'Posunúť nahor';
 $labels['mh_down'] = 'Posunúť nadol';
 $labels['mh_priority'] = 'Pravidlá sa vyhodnocujú zhora nadol. Farbu určuje prvé vyhovujúce pravidlo.';
 $labels['mh_title'] = 'Farebné rozlišovanie správ';
-$labels['mh_matches'] = 'sa zhoduje s';
 $labels['mh_color'] = 'Farba';
 $labels['mh_delete'] = 'Odstrániť';
 $labels['mh_delete_description'] = 'Odstrániť toto pravidlo';
@@ -20,7 +19,6 @@ $labels['deleteconfirm'] = 'Chcete skutočne odstrániť toto pravidlo?';
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'Chyba v pravidle';
-$labels['inputempty'] = 'Jedna alebo viacero zhôd je prázdnych';
 $labels['invalidcolor'] = 'Neplatná farba';
 
 ?>

@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Resaltáu de mensaxes';
-$labels['mh_matches'] = 'coincide con';
 $labels['mh_color'] = 'Color';
 $labels['mh_delete'] = 'Desaniciar';
 $labels['mh_delete_description'] = 'Desaniciar esta regla';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Amestar regla';
 $labels['mh_add_description'] = 'Amestar una regla debaxo d\'esta';
 $labels['deleteconfirm'] = '¿Quies desaniciar esta regla?';
 $labels['headererror'] = 'Error na regla de mensaxes';
-$labels['inputempty'] = 'Unu o más criterios de coincidencia tán baleros';
 $labels['invalidcolor'] = 'Color non válidu';
 $labels['mh_contains_example'] = 'Factura';
 $labels['mh_match_type'] = 'Tipu de coincidencia';

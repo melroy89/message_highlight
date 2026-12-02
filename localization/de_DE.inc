@@ -10,7 +10,6 @@ $labels['mh_up'] = 'Nach oben';
 $labels['mh_down'] = 'Nach unten';
 $labels['mh_priority'] = 'Regeln werden von oben nach unten geprüft. Die erste passende Regel bestimmt die Farbe.';
 $labels['mh_title'] = 'Nachrichtenmarkierung';
-$labels['mh_matches'] = 'enthält';
 $labels['mh_color'] = 'Farbe';
 $labels['mh_delete'] = 'Löschen';
 $labels['mh_delete_description'] = 'Diese Regel löschen';
@@ -20,6 +19,5 @@ $labels['deleteconfirm'] = 'Möchten Sie diese Regel wirklich löschen?';
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'Diese Regel ist fehlerhaft';
-$labels['inputempty'] = 'Ein oder mehrere Treffer sind leer';
 $labels['invalidcolor'] = 'Ungültige Farbauswahl';
 ?>

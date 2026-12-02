@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'הדגשת הודעות';
-$labels['mh_matches'] = 'תואם ל־';
 $labels['mh_color'] = 'צבע';
 $labels['mh_delete'] = 'מחיקה';
 $labels['mh_delete_description'] = 'מחיקת כלל זה';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'הוספת כלל';
 $labels['mh_add_description'] = 'הוספת כלל מתחת לכלל זה';
 $labels['deleteconfirm'] = 'האם למחוק כלל זה?';
 $labels['headererror'] = 'שגיאה בכלל הודעות';
-$labels['inputempty'] = 'קריטריון התאמה אחד או יותר ריקים';
 $labels['invalidcolor'] = 'צבע לא תקין';
 $labels['mh_contains_example'] = 'חשבונית';
 $labels['mh_match_type'] = 'סוג התאמה';

@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'Berjochten markearje';
-$labels['mh_matches'] = 'komt oerien mei';
 $labels['mh_color'] = 'Kleur';
 $labels['mh_delete'] = 'Fuortsmite';
 $labels['mh_delete_description'] = 'Dizze regel fuortsmite';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'Wolle jo dizze regel wis fuortsmite?';
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'Flater yn berjochtregel';
-$labels['inputempty'] = 'Ien of mear oerienkomstkritearia binne leech';
 $labels['invalidcolor'] = 'Unjildige kleur';
 
 $labels['mh_contains_example'] = 'Faktuer';

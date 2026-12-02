@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'Nîşankirina peyaman';
-$labels['mh_matches'] = 'li hev tê digel';
 $labels['mh_color'] = 'Reng';
 $labels['mh_delete'] = 'Jê bibe';
 $labels['mh_delete_description'] = 'Vê rêzikê jê bibe';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'Tu bi rastî dixwazî vê rêzikê jê bibî?';
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'Di rêzika peyamê de çewtî heye';
-$labels['inputempty'] = 'Yek an çend pîvanên lihevhatinê vala ne';
 $labels['invalidcolor'] = 'Rengê nederbasdar';
 
 $labels['mh_contains_example'] = 'Fatûre';

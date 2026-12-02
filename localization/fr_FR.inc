@@ -10,7 +10,6 @@ $labels['mh_up'] = 'Monter';
 $labels['mh_down'] = 'Descendre';
 $labels['mh_priority'] = 'Les règles sont évaluées de haut en bas. La première règle qui correspond détermine la couleur.';
 $labels['mh_title'] = 'Mise en valeur des messages';
-$labels['mh_matches'] = 'Correspondance';
 $labels['mh_color'] = 'Couleur';
 $labels['mh_delete'] = 'Supprimer';
 $labels['mh_delete_description'] = 'Supprimer cette règle';
@@ -20,7 +19,6 @@ $labels['deleteconfirm'] = 'Voulez-vous réellement supprimer cette règle ?';
 
 // Cela ne devrait jamais arriver, mais on ne sait jamais
 $labels['headererror'] = 'Erreur dans la règle sur les messages';
-$labels['inputempty'] = 'Une ou plusieurs de vos correspondances sont vides';
 $labels['invalidcolor'] = 'Couleur invalide';
 
 ?>

@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'ការរំលេចសារ';
-$labels['mh_matches'] = 'ត្រូវគ្នានឹង';
 $labels['mh_color'] = 'ពណ៌';
 $labels['mh_delete'] = 'លុប';
 $labels['mh_delete_description'] = 'លុបច្បាប់នេះ';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'តើអ្នកពិតជាចង់លុប�
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'កំហុសក្នុងច្បាប់សារ';
-$labels['inputempty'] = 'លក្ខខណ្ឌផ្គូផ្គងមួយ ឬច្រើនគឺទទេ';
 $labels['invalidcolor'] = 'ពណ៌មិនត្រឹមត្រូវ';
 
 $labels['mh_contains_example'] = 'វិក្កយបត្រ';

@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Asebrureq n yiznan';
-$labels['mh_matches'] = 'yemṣada d';
 $labels['mh_color'] = 'Ini';
 $labels['mh_delete'] = 'Kkes';
 $labels['mh_delete_description'] = 'Kkes alugen-a';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Rnu alugen';
 $labels['mh_add_description'] = 'Rnu alugen ddaw n wa';
 $labels['deleteconfirm'] = 'Tebɣiḍ ad tekkseḍ alugen-a?';
 $labels['headererror'] = 'Tuccḍa deg ulugen n yiznan';
-$labels['inputempty'] = 'Yiwen neɣ ugar n yisefran n umṣada d ilmawen';
 $labels['invalidcolor'] = 'Ini arameɣtu';
 $labels['mh_contains_example'] = 'Tafaturt';
 $labels['mh_match_type'] = 'Anaw n umṣada';

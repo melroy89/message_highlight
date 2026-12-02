@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = '郵件醒目提示';
-$labels['mh_matches'] = '符合';
 $labels['mh_color'] = '顏色';
 $labels['mh_delete'] = '刪除';
 $labels['mh_delete_description'] = '刪除此規則';
@@ -9,7 +8,6 @@ $labels['mh_add'] = '新增規則';
 $labels['mh_add_description'] = '在此規則下方新增規則';
 $labels['deleteconfirm'] = '確定要刪除此規則嗎？';
 $labels['headererror'] = '郵件規則錯誤';
-$labels['inputempty'] = '一或多個比對條件為空白';
 $labels['invalidcolor'] = '無效的顏色';
 $labels['mh_contains_example'] = '發票';
 $labels['mh_match_type'] = '比對類型';

@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Nachrichtenmarkierung';
-$labels['mh_matches'] = 'enthält';
 $labels['mh_color'] = 'Farbe';
 $labels['mh_delete'] = 'Löschen';
 $labels['mh_delete_description'] = 'Diese Regel löschen';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Regel hinzufügen';
 $labels['mh_add_description'] = 'Eine Regel unter dieser Regel hinzufügen';
 $labels['deleteconfirm'] = 'Möchten Sie diese Regel wirklich löschen?';
 $labels['headererror'] = 'Diese Regel ist fehlerhaft';
-$labels['inputempty'] = 'Ein oder mehrere Treffer sind leer';
 $labels['invalidcolor'] = 'Ungültige Farbauswahl';
 $labels['mh_contains_example'] = 'Rechnung';
 $labels['mh_match_type'] = 'Vergleichsart';

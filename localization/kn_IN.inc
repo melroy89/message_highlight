@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'ಸಂದೇಶಗಳನ್ನು ಹೈಲೈಟ್ ಮಾಡಿ';
-$labels['mh_matches'] = 'ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ';
 $labels['mh_color'] = 'ಬಣ್ಣ';
 $labels['mh_delete'] = 'ಅಳಿಸಿ';
 $labels['mh_delete_description'] = 'ಈ ನಿಯಮವನ್ನು ಅಳಿಸಿ';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'ಈ ನಿಯಮವನ್ನು ಅಳಿಸಲು �
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'ಸಂದೇಶ ನಿಯಮದಲ್ಲಿ ದೋಷ';
-$labels['inputempty'] = 'ಒಂದು ಅಥವಾ ಹೆಚ್ಚು ಹೊಂದಾಣಿಕೆ ಮಾನದಂಡಗಳು ಖಾಲಿಯಾಗಿವೆ';
 $labels['invalidcolor'] = 'ಅಮಾನ್ಯ ಬಣ್ಣ';
 
 $labels['mh_contains_example'] = 'ಸರಕುಪಟ್ಟಿ';

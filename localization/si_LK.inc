@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'පණිවිඩ ඉස්මතු කිරීම';
-$labels['mh_matches'] = 'ගැළපේ';
 $labels['mh_color'] = 'වර්ණය';
 $labels['mh_delete'] = 'මකන්න';
 $labels['mh_delete_description'] = 'මෙම නීතිය මකන්න';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'ඔබට මෙම නීතිය මැකීම�
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'පණිවිඩ නීතියේ දෝෂයකි';
-$labels['inputempty'] = 'ගැළපීමේ නිර්ණායක එකක් හෝ වැඩි ගණනක් හිස්ය';
 $labels['invalidcolor'] = 'වලංගු නොවන වර්ණයකි';
 
 $labels['mh_contains_example'] = 'ඉන්වොයිසිය';

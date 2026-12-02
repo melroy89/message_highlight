@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Elstaraĵoj de la mesaĝo';
-$labels['mh_matches'] = 'kongruas kun';
 $labels['mh_color'] = 'koloro';
 $labels['mh_delete'] = 'forigi';
 $labels['mh_delete_description'] = 'Forigi ĉi tiun regulon';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Aldoni regulon';
 $labels['mh_add_description'] = 'Aldoni regulon sub ĉi tiu';
 $labels['deleteconfirm'] = 'Ĉu vi vere volas forigi ĉi tiun regulon?';
 $labels['headererror'] = 'Eraro en mesaĝa regulo';
-$labels['inputempty'] = 'Unu aŭ pluraj el viaj matĉoj estas malplenaj.';
 $labels['invalidcolor'] = 'Nevalida koloro';
 $labels['mh_contains_example'] = 'Fakturo';
 $labels['mh_match_type'] = 'Tipo de kongruo';

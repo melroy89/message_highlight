@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'ئېلخەتلەرنى يورۇتۇش';
-$labels['mh_matches'] = 'ماس كېلىدۇ';
 $labels['mh_color'] = 'رەڭ';
 $labels['mh_delete'] = 'ئۆچۈرۈش';
 $labels['mh_delete_description'] = 'بۇ قائىدىنى ئۆچۈرۈش';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'بۇ قائىدىنى راستىنلا ئۆچۈرە�
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'ئېلخەت قائىدىسىدە خاتالىق بار';
-$labels['inputempty'] = 'بىر ياكى بىر قانچە ماسلىشىش شەرتى بوش';
 $labels['invalidcolor'] = 'ئىناۋەتسىز رەڭ';
 
 $labels['mh_contains_example'] = 'تالون';

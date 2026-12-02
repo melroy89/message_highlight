@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Fremhævning af beskeder';
-$labels['mh_matches'] = 'matcher';
 $labels['mh_color'] = 'Farve';
 $labels['mh_delete'] = 'Slet';
 $labels['mh_delete_description'] = 'Slet denne regel';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Tilføj regel';
 $labels['mh_add_description'] = 'Tilføj en regel under denne';
 $labels['deleteconfirm'] = 'Vil du virkelig slette denne regel?';
 $labels['headererror'] = 'Fejl i beskedregel';
-$labels['inputempty'] = 'Et eller flere matchkriterier er tomme';
 $labels['invalidcolor'] = 'Ugyldig farve';
 $labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Matchtype';

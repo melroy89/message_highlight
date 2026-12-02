@@ -10,7 +10,6 @@ $labels['mh_down'] = 'Move down';
 $labels['mh_priority'] = 'Rules are checked from top to bottom. The first matching rule sets the color.';
 $labels['mh_edge'] = 'Show highlights as a colored left edge';
 $labels['mh_title'] = 'Message Highlights';
-$labels['mh_matches'] = 'matches';
 $labels['mh_color'] = 'Color';
 $labels['mh_delete'] = 'Delete';
 $labels['mh_delete_description'] = 'Delete this rule';
@@ -20,7 +19,6 @@ $labels['deleteconfirm'] = 'Do you really want to delete this rule?';
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'Error in message rule';
-$labels['inputempty'] = 'One or more of your matches are empty';
 $labels['invalidcolor'] = 'Invalid color';
 
 ?>

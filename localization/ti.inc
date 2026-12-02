@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'ምድማቕ መልእኽትታት';
-$labels['mh_matches'] = 'ይሰማማዕ';
 $labels['mh_color'] = 'ሕብሪ';
 $labels['mh_delete'] = 'ደምስስ';
 $labels['mh_delete_description'] = 'ነዚ ሕጊ ደምስስ';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'ነዚ ሕጊ ብርግጽ ክትደምስሶ ትደ
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'ኣብ ሕጊ መልእኽቲ ጌጋ ኣሎ';
-$labels['inputempty'] = 'ሓደ ወይ ልዕሊኡ መዐቀኒታት ምስምማዕ ባዶ እዮም';
 $labels['invalidcolor'] = 'ዘይቅኑዕ ሕብሪ';
 
 $labels['mh_contains_example'] = 'መኽፈሊ ሰነድ';

@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Fremheving av meldinger';
-$labels['mh_matches'] = 'samsvarer med';
 $labels['mh_color'] = 'Farge';
 $labels['mh_delete'] = 'Slett';
 $labels['mh_delete_description'] = 'Slett denne regelen';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Legg til regel';
 $labels['mh_add_description'] = 'Legg til en regel under denne';
 $labels['deleteconfirm'] = 'Vil du virkelig slette denne regelen?';
 $labels['headererror'] = 'Feil i meldingsregel';
-$labels['inputempty'] = 'Ett eller flere samsvarskriterier er tomme';
 $labels['invalidcolor'] = 'Ugyldig farge';
 $labels['mh_contains_example'] = 'Faktura';
 $labels['mh_match_type'] = 'Samsvarstype';

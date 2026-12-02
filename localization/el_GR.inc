@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Επισήμανση μηνυμάτων';
-$labels['mh_matches'] = 'ταιριάζει με';
 $labels['mh_color'] = 'Χρώμα';
 $labels['mh_delete'] = 'Διαγραφή';
 $labels['mh_delete_description'] = 'Διαγραφή αυτού του κανόνα';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Προσθήκη κανόνα';
 $labels['mh_add_description'] = 'Προσθήκη κανόνα κάτω από αυτόν';
 $labels['deleteconfirm'] = 'Θέλετε πραγματικά να διαγράψετε αυτόν τον κανόνα;';
 $labels['headererror'] = 'Σφάλμα στον κανόνα μηνυμάτων';
-$labels['inputempty'] = 'Ένα ή περισσότερα κριτήρια αντιστοίχισης είναι κενά';
 $labels['invalidcolor'] = 'Μη έγκυρο χρώμα';
 $labels['mh_contains_example'] = 'Τιμολόγιο';
 $labels['mh_match_type'] = 'Τύπος αντιστοίχισης';

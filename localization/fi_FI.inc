@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Viestien korostus';
-$labels['mh_matches'] = 'vastaa';
 $labels['mh_color'] = 'Väri';
 $labels['mh_delete'] = 'Poista';
 $labels['mh_delete_description'] = 'Poista tämä sääntö';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Lisää sääntö';
 $labels['mh_add_description'] = 'Lisää sääntö tämän alapuolelle';
 $labels['deleteconfirm'] = 'Haluatko varmasti poistaa tämän säännön?';
 $labels['headererror'] = 'Virhe viestisäännössä';
-$labels['inputempty'] = 'Yksi tai useampi vastaavuusehto on tyhjä';
 $labels['invalidcolor'] = 'Virheellinen väri';
 $labels['mh_contains_example'] = 'Lasku';
 $labels['mh_match_type'] = 'Vastaavuuden tyyppi';

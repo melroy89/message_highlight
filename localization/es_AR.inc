@@ -1,7 +1,6 @@
 <?php
 $labels = array();
 $labels['mh_title'] = 'Resaltado de mensajes';
-$labels['mh_matches'] = 'coincide con';
 $labels['mh_color'] = 'Color';
 $labels['mh_delete'] = 'Eliminar';
 $labels['mh_delete_description'] = 'Eliminar esta regla';
@@ -9,7 +8,6 @@ $labels['mh_add'] = 'Agregar regla';
 $labels['mh_add_description'] = 'Agregar una regla debajo de esta';
 $labels['deleteconfirm'] = '¿Quieres eliminar esta regla?';
 $labels['headererror'] = 'Error en la regla de mensajes';
-$labels['inputempty'] = 'Uno o más criterios de coincidencia están vacíos';
 $labels['invalidcolor'] = 'Color no válido';
 $labels['mh_contains_example'] = 'Factura';
 $labels['mh_match_type'] = 'Tipo de coincidencia';

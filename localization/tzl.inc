@@ -1,6 +1,5 @@
 <?php
 $labels['mh_title'] = 'Penetrontas dels mensatxen';
-$labels['mh_matches'] = 'corespúnsa à';
 $labels['mh_color'] = 'Colour';
 $labels['mh_delete'] = 'Zeletar';
 $labels['mh_delete_description'] = 'Zeletar acest regleu';
@@ -10,7 +9,6 @@ $labels['deleteconfirm'] = 'Desirás-tu realmint zeletar acest regleu?';
 
 // these should never happen, but add anyways
 $labels['headererror'] = 'Ärör in el regleu dels mensatxen';
-$labels['inputempty'] = 'Viens eda pü creteriuns da corespunsençù sint devoids';
 $labels['invalidcolor'] = 'Colour non valáivel';
 
 $labels['mh_contains_example'] = 'Invice';
