@@ -4,7 +4,9 @@ With this plugin you can colorize the message index rows based on specific crite
 
 ## Features
 
-Go to your Roundcube settings area and select rules to highlight emails in your mailview.
+In **Settings → Message Highlights**, arrange rules in priority order. The first matching rule supplies the colour. Choose **Unread** to highlight unread messages without entering any text. Marking a message read immediately reveals the next matching colour or the normal row style.
+
+In Elastic, choose **Show highlights as a coloured left edge** for a subtle marker. Full-row highlights automatically use dark or light text for contrast.
 
 ## Install
 

@@ -1,22 +1,88 @@
-/* mail list */
-.rcmfd_mh_row td {
-    background-color: transparent !important;
-    color: #fff !important;
+/* Leave selected rows to Elastic so keyboard and mouse selection stay visible. */
+#messagelist tr.rcmfd_mh_row:not(.selected):not(.mh_edge) > td {
+    background: linear-gradient(var(--mh-color), var(--mh-color)) white;
 }
 
-.rcmfd_mh_row_dark td * {
-    color: #fff !important;
+#messagelist tr.rcmfd_mh_row:not(.selected):not(.mh_edge) > td,
+#messagelist tr.rcmfd_mh_row:not(.selected):not(.mh_edge) > td * {
+    color: var(--mh-foreground);
+}
+
+#messagelist tr.rcmfd_mh_row.mh_edge > td:first-child,
+#messagelist:not(.withselection) tr.rcmfd_mh_row.mh_edge > td.selection + td {
+    box-shadow: inset 3px 0 var(--mh-color);
 }
 
 /* preferences */
 
-.mh_preferences_row {
+.mh_preferences_row,
+.mh_edge_setting,
+.mh_priority_controls,
+.mh_swatch_group,
+.mh_rule_actions {
     display: flex;
     align-items: center;
+    gap: .5rem;
 }
 
-.mh_preferences_row .mh_button {
-    border: 1px solid #ced4da;
+.mh_preferences_row {
+    flex-wrap: wrap;
+    row-gap: .65rem;
+    padding-block: .25rem;
+}
+
+.mh_preferences_row > .ml-3,
+.mh_edge_setting label {
+    margin: 0 !important;
+}
+
+.mh_match_value {
+    flex: 1 1 10rem;
+    min-width: 0;
+}
+
+.mh_match_value input {
+    width: 100%;
+}
+
+.mh_swatch_group .mColorPickerTrigger {
+    border-radius: .25rem;
+    vertical-align: middle;
+}
+
+.mh_priority_controls {
+    gap: 0;
+}
+
+.mh_priority_controls button {
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.mh_priority_controls .mh_up {
+    border-start-end-radius: 0;
+    border-end-end-radius: 0;
+}
+
+.mh_priority_controls .mh_down {
+    margin-inline-start: -1px;
+    border-start-start-radius: 0;
+    border-end-start-radius: 0;
+}
+
+.mh_priority_controls button:focus-visible {
+    position: relative;
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+}
+
+@media (max-width: 35rem) {
+    .mh_match_value {
+        flex-basis: 100%;
+    }
 }
 
 /* pencil icon for settings item */

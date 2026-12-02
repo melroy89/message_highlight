@@ -1,10 +1,14 @@
 <?php
+$labels['mh_edge'] = 'Hervorhebungen als farbigen linken Rand anzeigen';
+$labels['mh_up'] = 'Nach oben';
+$labels['mh_down'] = 'Nach unten';
+$labels['mh_priority'] = 'Regeln werden von oben nach unten geprüft. Die erste passende Regel bestimmt die Farbe.';
 $labels['mh_title'] = 'Nachrichtenmarkierung';
 $labels['mh_matches'] = 'enthält';
 $labels['mh_color'] = 'Farbe';
-$labels['mh_delete'] = 'löschen';
+$labels['mh_delete'] = 'Löschen';
 $labels['mh_delete_description'] = 'Diese Regel löschen';
-$labels['mh_add'] = 'hinzufügen';
+$labels['mh_add'] = 'Hinzufügen';
 $labels['mh_add_description'] = 'Eine Regel hinzufügen';
 $labels['deleteconfirm'] = 'Möchten Sie diese Regel wirklich löschen?';
 

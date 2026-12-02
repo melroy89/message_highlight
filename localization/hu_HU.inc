@@ -1,7 +1,11 @@
 <?php
+$labels['mh_edge'] = 'Kiemelés színes bal oldali szegéllyel';
+$labels['mh_up'] = 'Feljebb';
+$labels['mh_down'] = 'Lejjebb';
+$labels['mh_priority'] = 'A szabályok ellenőrzése felülről lefelé történik. A színt az első egyező szabály határozza meg.';
 $labels['mh_title'] = 'Üzenetek kiemelése';
 $labels['mh_matches'] = 'tartalmazza';
-$labels['mh_color'] = 'kiemelés színnel';
+$labels['mh_color'] = 'Kiemelés színnel';
 $labels['mh_delete'] = 'Törlés';
 $labels['mh_delete_description'] = 'Szabály törlése';
 $labels['mh_add'] = 'Hozzáadás';

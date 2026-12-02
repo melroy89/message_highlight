@@ -9,45 +9,77 @@ $(document).ready(function() {
     /* listen to receive row event after asking for another row */
     rcmail.addEventListener('plugin.mh_receive_row', mh_receive_row);
 
-    /* initialise button click events */
-    $('.mh_delete').click(function(e) {
-        e.preventDefault();
-        mh_delete(this);
-    });
-
-    $('.mh_add').click(function(e) {
-        e.preventDefault();
-        mh_add(this);
-    });
+    function toggleMatchField() {
+      $(this).closest('.mh_preferences_row').find('.mh_matches, .rcmfd_mh_input').parent().toggle(this.value !== 'unread');
+    }
+    $('.rcmfd_mh_header').each(toggleMatchField);
+    $(document)
+      .on('change', '.rcmfd_mh_header', toggleMatchField)
+      .on('click', '.mh_delete', function() { mh_delete(this); })
+      .on('click', '.mh_add', function() { mh_add(this); })
+      .on('click', '.mh_up, .mh_down', function() { mh_move(this); });
+    mh_update_priority();
   }
 });
 
 /* insert row event to color a mail row */
 function mh_insert_row(evt) {
 
-    if(!rcmail.env.messages) return;
+    var element = evt.row.obj;
+    var message = rcmail.env.messages && rcmail.env.messages[evt.row.uid];
+    if (!element || !message || !message.flags) return;
+    var flags = message.flags;
+    if (!flags.plugin_mh_color && !flags.plugin_mh_unread) return;
 
-    var message = rcmail.env.messages[evt.row.uid];
-
-    // check if our color info is present
-    if(message.flags && message.flags.plugin_mh_color) {
-        var row = $(evt.row.obj);
-        row.addClass('rcmfd_mh_row');
-
-        evt.row.obj.style.backgroundColor = message.flags.plugin_mh_color;
-
-        var color_brightness = brightness(message.flags.plugin_mh_color);
-        if (color_brightness !== null && color_brightness < 123) {
-            row.addClass('rcmfd_mh_row_dark');
-        }
-
+    var previous;
+    function update() {
+      var color = (element.classList.contains('unread') && flags.plugin_mh_unread) || flags.plugin_mh_color || '';
+      if (color === previous) return;
+      previous = color;
+      var row = $(element);
+      row.toggleClass('rcmfd_mh_row', !!color);
+      if (rcmail.env.mh_elastic) {
+        row.toggleClass('mh_edge', !!rcmail.env.mh_edge);
+        element.style.setProperty('--mh-color', color);
+        element.style.setProperty('--mh-foreground', color ? mh_foreground(color) : '');
+      } else {
+        element.style.backgroundColor = color;
+        var level = color && brightness(color);
+        row.toggleClass('rcmfd_mh_row_dark', !!color && level !== null && level < 123);
+      }
     }
+    update();
+    if (flags.plugin_mh_unread) {
+      new MutationObserver(update).observe(element, {attributes: true, attributeFilter: ['class']});
+    }
+}
+
+function mh_update_priority() {
+  var rows = $('.mh_preferences_row');
+  rows.find('.mh_up, .mh_down').prop('disabled', false);
+  rows.first().find('.mh_up').prop('disabled', true);
+  rows.last().find('.mh_down').prop('disabled', true);
+}
+
+function mh_move(button) {
+  var row = $(button).closest('tr');
+  var up = $(button).hasClass('mh_up');
+  var neighbor = up ? row.prev() : row.next();
+  if (!neighbor.find('.mh_preferences_row').length) return;
+
+  if (up) row.insertBefore(neighbor);
+  else row.insertAfter(neighbor);
+
+  mh_update_priority();
+  if (button.disabled) row.find(up ? '.mh_down' : '.mh_up').trigger('focus');
+  else button.focus();
 }
 
 /* delete a settings row */
 function mh_delete(button) {
   if (confirm(rcmail.get_label('message_highlight.deleteconfirm'))) {
     $(button).closest('tr').remove();
+    mh_update_priority();
   }
 }
 
@@ -65,15 +97,7 @@ function mh_receive_row(data) {
 
   $(row).find('.mh_color_input').mColorPicker();
 
-  $('.mh_delete').unbind('click').click(function(e) {
-      e.preventDefault();
-      mh_delete(this);
-  });
-
-  $('.mh_add').unbind('click').click(function(e) {
-      e.preventDefault();
-      mh_add(this);
-  });
+  mh_update_priority();
 
 }
 
@@ -93,3 +117,17 @@ function brightness(hex) {
     return (rgb[0] * 299 + rgb[1] * 587 + rgb[2] * 114) / 1000
 }
 
+
+// Choose the higher contrast of black and white using relative luminance.
+function mh_foreground(color) {
+  var hex = color.slice(1);
+  if (!/^([0-9a-f]{3,4}|[0-9a-f]{6})$/i.test(hex)) return 'inherit';
+  var alpha = hex.length === 4 ? parseInt(hex[3], 16) / 15 : 1;
+  if (hex.length <= 4) hex = hex.slice(0, 3).replace(/./g, c => c + c);
+  var channels = hex.match(/../g).map(pair => {
+    var value = alpha * parseInt(pair, 16) / 255 + (1 - alpha);
+    return value <= 0.04045 ? value / 12.92 : Math.pow((value + 0.055) / 1.055, 2.4);
+  });
+  var luminance = channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722;
+  return (luminance + 0.05) / 0.05 >= 1.05 / (luminance + 0.05) ? '#000' : '#fff';
+}

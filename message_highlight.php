@@ -37,6 +37,10 @@ class message_highlight extends rcube_plugin
 
     $skin_path = $this->local_skin_path();
     $this->include_stylesheet("$skin_path/message_highlight.css");
+    if ($skin_path === 'skins/elastic' && $this->rc->task === 'mail') {
+      $this->rc->output->set_env('mh_elastic', true);
+      $this->rc->output->set_env('mh_edge', (bool) $this->rc->config->get('message_highlight_edge', false));
+    }
 
 
   }
@@ -69,28 +73,18 @@ class message_highlight extends rcube_plugin
     
     // loop over all messages and add highlight color to each message
     foreach($p['messages'] as $message) {
-      if(($color = $this->mh_find_match($message)) !== false ) {
-        $message->list_flags['extra_flags']['plugin_mh_color'] = $color;
+      foreach ($this->prefs as $rule) {
+        if ($rule['header'] === 'unread') {
+          $message->list_flags['extra_flags']['plugin_mh_unread'] ??= $rule['color'];
+        } elseif (mb_stripos(rcube_mime::decode_header($message->{$rule['header']}), $rule['input'], 0, 'UTF-8') !== false) {
+          $message->list_flags['extra_flags']['plugin_mh_color'] = $rule['color'];
+          break;
+        }
       }
     }
     return($p);
   }
 
-
-  /**
-   * find a match
-   *
-   * @param $message
-   * @return bool
-   */
-  function mh_find_match($message) {
-    foreach($this->prefs as $p) {
-      if(mb_stripos(rcube_mime::decode_header($message->{$p['header']}), $p['input'], 0, 'UTF-8') !== false) {
-        return($p['color']);
-      }
-    }
-    return false;
-  }
 
   // user preferences
   function mh_preferences($args) {
@@ -98,21 +92,28 @@ class message_highlight extends rcube_plugin
       $this->add_texts('localization/', false);
 
       $args['blocks']['mh_preferences'] =  array(
-        'options' => array(),
+        'options' => array(array('content' => rcube_utils::rep_specialchars_output($this->gettext('mh_priority')))),
         'name'    => rcube_utils::rep_specialchars_output($this->gettext('mh_title'))
         );
 
-      $i = 1;
+      if ($this->local_skin_path() === 'skins/elastic') {
+        $edge = new html_checkbox(array('name' => '_mh_edge', 'value' => '1', 'id' => 'mh_edge'));
+        $args['blocks']['mh_preferences']['options'][] = array(
+          'content' => html::div('mh_edge_setting', $edge->show($this->rc->config->get('message_highlight_edge', false) ? '1' : '0')
+            . html::label('mh_edge', $this->gettext('mh_edge')))
+        );
+      }
+      $i = count($args['blocks']['mh_preferences']['options']);
       $prefs = $this->rc->config->get('message_highlight', array());
 
       foreach($prefs as $p) {
         $args['blocks']['mh_preferences']['options'][$i++] = array(
-          'content' => $this->mh_get_form_row($p['header'], $p['input'], $p['color'], true)
+          'content' => $this->mh_get_form_row($p['header'], $p['input'] ?? '', $p['color'], true)
         );
       }
 
       // no rows yet, add 1 empty row
-      if($i == 1) {
+      if(!$prefs) {
         $args['blocks']['mh_preferences']['options'][$i] = array(
           'content' => 	$this->mh_get_form_row()
           );
@@ -136,28 +137,46 @@ class message_highlight extends rcube_plugin
     $header_select->add(rcube_utils::rep_specialchars_output($this->gettext('to')), 'to');
     $header_select->add(rcube_utils::rep_specialchars_output($this->gettext('cc')), 'cc');
 
+    $header_select->add(rcube_utils::rep_specialchars_output($this->rc->gettext('unread')), 'unread');
+
     // input field
     $input = new html_inputfield(array('name' => '_mh_input[]', 'class' => 'rcmfd_mh_input form-control', 'type' => 'text', 'autocomplete' => 'off', 'value' => $input));
 
     // color box
     $color = html::tag('input', array('id' => uniqid() ,'name' => '_mh_color[]', 'class' => 'mh_color_input', 'value' => $color, 'data-text' => 'hidden', 'data-hex' => 'true'));
 
-    // delete button
-    // $button = html::a(array('href' => '#', 'class' => '  ', 'title' => $this->gettext('mh_delete')) , 'del');
-    $button = html::tag('a', array('href' => '#', 'class' => 'button icon mh_delete ', 'title' => $this->gettext('mh_delete')), '');
-    // $add_button = html::a(array('href' => '#', 'class' => 'button icon mh_add', 'title' => $this->gettext('mh_add')), '');
-    // add button
-    $button = html::tag('input', array('class' => 'button mh_delete mh_button form-control btn btn-defaut', 'type' => 'button', 'value' => $this->gettext('mh_delete'), 'title' => $this->gettext('mh_delete_description')));
-    $add_button = html::tag('input', array('class' => 'button mh_add mh_button form-control btn btn-default', 'type' => 'button', 'value' => $this->gettext('mh_add'), 'title' => $this->gettext('mh_add_description')));
+    $delete_button = html::tag('input', [
+      'class' => 'button mh_delete btn btn-outline-secondary',
+      'type' => 'button',
+      'value' => $this->gettext('mh_delete'),
+      'title' => $this->gettext('mh_delete_description'),
+    ]);
+    $add_button = html::tag('input', [
+      'class' => 'button mh_add btn btn-outline-secondary',
+      'type' => 'button',
+      'value' => $this->gettext('mh_add'),
+      'title' => $this->gettext('mh_add_description'),
+    ]);
 
-    $content = html::div('mh_preferences_row',
+    $move_buttons = '';
+    foreach (['up' => '↑', 'down' => '↓'] as $direction => $arrow) {
+      $label = $this->gettext('mh_' . $direction);
+      $move_buttons .= html::tag('button', [
+        'type' => 'button',
+        'class' => 'btn btn-outline-secondary mh_' . $direction,
+        'title' => $label,
+        'aria-label' => $label,
+      ], $arrow);
+    }
+
+    $content = html::div('mh_preferences_row flex-wrap',
+      html::div('mh_priority_controls', $move_buttons) .
       html::div('', $header_select->show($header)) .
       html::div('ml-3 text-center', html::span('mh_matches', rcube_utils::rep_specialchars_output($this->gettext('mh_matches')))) .
-      html::div('ml-3', $input->show()) .
-      html::div('ml-5 text-center', html::span('mh_color', rcube_utils::rep_specialchars_output($this->gettext('mh_color')))) .
-      html::div('ml-3', $color) .
-      html::div('ml-3', $button) .
-      html::div('ml-3', $add_button)
+      html::div('ml-3 mh_match_value', $input->show()) .
+      html::div('ml-3 mh_swatch_group',
+        html::span('mh_color', rcube_utils::rep_specialchars_output($this->gettext('mh_color'))) . ' ' . $color) .
+      html::div('ml-3 mh_rule_actions', $delete_button . ' ' . $add_button)
     );
 
     return($content);
@@ -177,13 +196,28 @@ class message_highlight extends rcube_plugin
   function mh_save($args) {
     if($args['section'] != 'mh_preferences') return;
 
+    // Validate raw values before Roundcube can clean invalid UTF-8 into an empty rule.
+    $fields = ['_mh_header', '_mh_input', '_mh_color'];
+    foreach ($fields as $field) {
+      if (!array_key_exists($field, $_POST)) {
+        continue;
+      }
+      if (!is_array($_POST[$field])) {
+        return $this->save_error($args, 'headererror');
+      }
+      foreach ($_POST[$field] as $value) {
+        if (!is_string($value) || !mb_check_encoding($value, 'UTF-8')) {
+          return $this->save_error($args, 'headererror');
+        }
+      }
+    }
+
     $headers = rcube_utils::get_input_value('_mh_header', rcube_utils::INPUT_POST, true);
     $inputs = rcube_utils::get_input_value('_mh_input', rcube_utils::INPUT_POST, true);
     $colors = rcube_utils::get_input_value('_mh_color', rcube_utils::INPUT_POST, true);
 
     if ($headers === null && $inputs === null && $colors === null) {
-      $args['prefs']['message_highlight'] = [];
-      return $args;
+      $headers = $inputs = $colors = [];
     }
 
     if (!is_array($headers) || !is_array($inputs) || !is_array($colors)
@@ -198,10 +232,12 @@ class message_highlight extends rcube_plugin
       if (!is_string($header) || !is_string($input) || !is_string($color)) {
         return $this->save_error($args, 'headererror');
       }
-      if ($input === '') {
+      if ($header === 'unread') {
+        $input = '';
+      } elseif ($input === '') {
         continue;
       }
-      if (!in_array($header, ['subject', 'from', 'to', 'cc'], true)) {
+      if (!in_array($header, ['subject', 'from', 'to', 'cc', 'unread'], true)) {
         return $this->save_error($args, 'headererror');
       }
       if (!preg_match('/^#(?:[0-9a-f]{3,4}|[0-9a-f]{6})$/iD', $color)) {
@@ -210,6 +246,9 @@ class message_highlight extends rcube_plugin
       $prefs[] = array('header' => $header, 'input' => $input, 'color' => $color);
     }
 
+    if ($this->local_skin_path() === 'skins/elastic') {
+      $args['prefs']['message_highlight_edge'] = rcube_utils::get_input_value('_mh_edge', rcube_utils::INPUT_POST) === '1';
+    }
     $args['prefs']['message_highlight'] = $prefs;
     return($args);
   }

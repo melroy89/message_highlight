@@ -1,4 +1,8 @@
 <?php
+$labels['mh_edge'] = 'Afficher les surlignages sous forme de bordure gauche colorée';
+$labels['mh_up'] = 'Monter';
+$labels['mh_down'] = 'Descendre';
+$labels['mh_priority'] = 'Les règles sont évaluées de haut en bas. La première règle qui correspond détermine la couleur.';
 $labels['mh_title'] = 'Mise en valeur des messages';
 $labels['mh_matches'] = 'Correspondance';
 $labels['mh_color'] = 'Couleur';
